@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Martino Wines × Máximo Gómez Saa | Alianza Tecnológica & Publicitaria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --wine-primary: #4A0E17;
+      --wine-dark: #23060B;
+      --wine-deep: #160205;
+      --wine-light: #6E1823;
+      --gold-primary: #C5A059;
+      --gold-light: #E6C280;
+      --gold-dark: #9E7B35;
+      --gold-gradient: linear-gradient(135deg, #E6C280 0%, #C5A059 50%, #9E7B35 100%);
+      --mercury-blue: #1E3A5F;
+      --mysterik-violet: #4A154B;
+      --bg-cream: #FAF8F5;
+      --text-dark: #1E2023;
+      --text-muted: #5F656F;
+      --card-bg: rgba(255, 255, 255, 0.96);
+      --card-border: rgba(197, 160, 89, 0.35);
+      --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.15);
+      --shadow-lg: 0 20px 45px rgba(0, 0, 0, 0.28);
+      --radius: 12px;
+      --transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--wine-dark);
+      color: #333;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* Top Utility Bar */
+    .top-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 64px;
+      background: rgba(22, 2, 5, 0.94);
+      backdrop-filter: blur(14px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 2rem;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(197, 160, 89, 0.3);
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .brand-emblem {
+      width: 36px;
+      height: 36px;
+      border: 1.5px solid var(--gold-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-light);
+      font-family: 'Cinzel', serif;
+      font-size: 17px;
+      font-weight: 700;
+      background: radial-gradient(circle, #4A0E17 0%, #160205 100%);
+    }
+
+    .brand-title {
+      color: #fff;
+      font-family: 'Cinzel', serif;
+      font-size: 1.05rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .brand-title span {
+      color: var(--gold-light);
+    }
+
+    .ecosystem-pills {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .eco-pill {
+      font-size: 0.72rem;
+      padding: 4px 10px;
+      border-radius: 14px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .pill-mercury {
+      background: rgba(30, 58, 95, 0.35);
+      border: 1px solid rgba(79, 148, 227, 0.4);
+      color: #93C5FD;
+    }
+
+    .pill-mysterik {
+      background: rgba(74, 21, 75, 0.35);
+      border: 1px solid rgba(216, 112, 147, 0.4);
+      color: #F472B6;
+    }
+
+    .pill-author {
+      background: rgba(197, 160, 89, 0.15);
+      border: 1px solid rgba(197, 160, 89, 0.4);
+      color: var(--gold-light);
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .view-toggle {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(197, 160, 89, 0.4);
+      color: var(--gold-light);
+      padding: 7px 15px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .view-toggle:hover {
+      background: rgba(197, 160, 89, 0.2);
+      border-color: var(--gold-light);
+    }
+
+    .btn-action {
+      background: var(--gold-gradient);
+      color: var(--wine-dark);
+      border: none;
+      padding: 7px 18px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: var(--transition);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-action:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(230, 194, 128, 0.4);
+    }
+
+    /* Presentation Container */
+    .deck-container {
+      width: 100vw;
+      height: 100vh;
+      padding-top: 64px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(ellipse at center, #2D080D 0%, #120104 100%);
+    }
+
+    /* Single Slide */
+    .slide {
+      position: absolute;
+      width: 90vw;
+      max-width: 1220px;
+      height: calc(100vh - 124px);
+      max-height: 720px;
+      background: #FFFFFF;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      padding: 2.3rem 2.8rem;
+      display: flex;
+      flex-direction: column;
+      opacity: 0;
+      visibility: hidden;
+      transform: scale(0.96) translateY(20px);
+      transition: opacity 0.45s ease, transform 0.45s ease, visibility 0.45s;
+      overflow-y: auto;
+      border: 1px solid rgba(197, 160, 89, 0.35);
+    }
+
+    .slide.active {
+      opacity: 1;
+      visibility: visible;
+      transform: scale(1) translateY(0);
+      z-index: 10;
+    }
+
+    /* Slide Header */
+    .slide-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 0.3rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .slide-kicker::before {
+      content: "";
+      width: 22px;
+      height: 2px;
+      background: var(--gold-primary);
+      display: inline-block;
+    }
+
+    .slide-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.95rem;
+      color: var(--wine-primary);
+      margin-bottom: 0.4rem;
+      line-height: 1.25;
+      font-weight: 700;
+    }
+
+    .slide-subtitle {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 1.3rem;
+      max-width: 920px;
+      line-height: 1.5;
+    }
+
+    /* Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.4rem;
+      flex: 1;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+      flex: 1;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      gap: 1.15rem;
+      flex: 1;
+    }
+
+    /* Cards */
+    .feature-card {
+      background: #FFFFFF;
+      border-radius: var(--radius);
+      border: 1px solid #ECE4DA;
+      padding: 1.3rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .feature-card:hover {
+      border-color: var(--gold-primary);
+      box-shadow: 0 8px 25px rgba(74, 14, 23, 0.08);
+      transform: translateY(-3px);
+    }
+
+    .card-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+      align-self: flex-start;
+    }
+
+    .badge-gold {
+      background: rgba(197, 160, 89, 0.15);
+      color: var(--gold-dark);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+    }
+
+    .badge-wine {
+      background: rgba(74, 14, 23, 0.1);
+      color: var(--wine-primary);
+      border: 1px solid rgba(74, 14, 23, 0.2);
+    }
+
+    .badge-mercury {
+      background: rgba(30, 58, 95, 0.12);
+      color: #1E3A5F;
+      border: 1px solid rgba(30, 58, 95, 0.3);
+    }
+
+    .badge-mysterik {
+      background: rgba(74, 21, 75, 0.12);
+      color: #6B1D5F;
+      border: 1px solid rgba(74, 21, 75, 0.3);
+    }
+
+    .card-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--wine-primary);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-desc {
+      font-size: 0.85rem;
+      color: #4A4E57;
+      margin-bottom: 0.7rem;
+      line-height: 1.5;
+    }
+
+    .card-list {
+      list-style: none;
+      margin-top: auto;
+    }
+
+    .card-list li {
+      font-size: 0.82rem;
+      color: #333;
+      padding: 3px 0 3px 16px;
+      position: relative;
+      line-height: 1.45;
+    }
+
+    .card-list li::before {
+      content: "•";
+      color: var(--gold-primary);
+      font-size: 1.15rem;
+      position: absolute;
+      left: 2px;
+      top: -1px;
+    }
+
+    /* Hero Slide (Slide 1) */
+    .slide-hero {
+      background: linear-gradient(135deg, #23060B 0%, #120104 100%);
+      color: #FFFFFF;
+      border: 2px solid var(--gold-primary);
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .slide-hero::before {
+      content: "";
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      right: 15px;
+      bottom: 15px;
+      border: 1px solid rgba(197, 160, 89, 0.28);
+      pointer-events: none;
+      border-radius: 8px;
+    }
+
+    .hero-pretitle {
+      font-family: 'Cinzel', serif;
+      font-size: 0.88rem;
+      letter-spacing: 4px;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.75rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      max-width: 950px;
+    }
+
+    .hero-title span {
+      background: var(--gold-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-desc {
+      font-size: 1rem;
+      color: #E2D7C8;
+      max-width: 880px;
+      margin-bottom: 1.6rem;
+      line-height: 1.65;
+    }
+
+    .hero-tags {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 1.8rem;
+    }
+
+    .hero-tag {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(197, 160, 89, 0.4);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      color: var(--gold-light);
+      letter-spacing: 0.5px;
+    }
+
+    .hero-footer {
+      font-size: 0.82rem;
+      color: #A39682;
+      border-top: 1px solid rgba(197, 160, 89, 0.2);
+      padding-top: 1rem;
+      width: 85%;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* Ecosystem Banner in Slide 2 */
+    .ecosystem-banner {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 1.2rem;
+      flex: 1;
+    }
+
+    .eco-card {
+      border-radius: var(--radius);
+      padding: 1.4rem;
+      background: #FFFFFF;
+      border: 1.5px solid #EAE3D9;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .eco-card.author-highlight {
+      background: linear-gradient(145deg, #FAF7F2 0%, #FFFFFF 100%);
+      border: 2px solid var(--gold-primary);
+    }
+
+    /* Node Location Cards (Slide 3) */
+    .node-card {
+      border: 1.5px solid #E5DCCF;
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .node-card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 5px;
+      height: 100%;
+      background: var(--gold-gradient);
+    }
+
+    .node-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 0.8rem;
+    }
+
+    .node-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      background: rgba(74, 14, 23, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--wine-primary);
+      font-size: 1.35rem;
+      border: 1px solid rgba(74, 14, 23, 0.15);
+    }
+
+    .node-meta h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      color: var(--wine-primary);
+    }
+
+    .node-meta span {
+      font-size: 0.8rem;
+      color: var(--gold-dark);
+      font-weight: 600;
+      display: block;
+    }
+
+    /* 4 Pillars Presentation (Slide 5) */
+    .pillar-box {
+      border-radius: var(--radius);
+      padding: 1.3rem;
+      background: #FAFAFA;
+      border: 1px solid #ECE7E1;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: var(--transition);
+    }
+
+    .pillar-box:hover {
+      border-color: var(--gold-primary);
+      background: #FFFFFF;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pillar-num {
+      position: absolute;
+      top: 10px;
+      right: 14px;
+      font-family: 'Cinzel', serif;
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: rgba(197, 160, 89, 0.4);
+    }
+
+    .pillar-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--wine-primary);
+      margin-bottom: 0.45rem;
+      padding-right: 25px;
+    }
+
+    /* Table (Slide 11) */
+    .table-container {
+      width: 100%;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid #E8E2D8;
+      box-shadow: var(--shadow-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+    }
+
+    th {
+      background: var(--wine-primary);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 12px 16px;
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    th.col-destacada {
+      background: var(--gold-gradient);
+      color: var(--wine-deep);
+      font-weight: 700;
+    }
+
+    td {
+      padding: 11px 16px;
+      border-bottom: 1px solid #EFEAE3;
+      color: #444;
+      vertical-align: middle;
+    }
+
+    tr:nth-child(even) td {
+      background: #FAF8F5;
+    }
+
+    td.cell-highlight {
+      background: rgba(197, 160, 89, 0.08) !important;
+      font-weight: 600;
+      color: var(--wine-primary);
+      border-left: 2px solid var(--gold-primary);
+      border-right: 2px solid var(--gold-primary);
+    }
+
+    /* Tier Cards (Slide 10) */
+    .tier-card {
+      border: 1.5px solid #E5DCCF;
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      position: relative;
+      transition: var(--transition);
+    }
+
+    .tier-card.featured {
+      border: 2px solid var(--gold-primary);
+      box-shadow: 0 12px 30px rgba(74, 14, 23, 0.12);
+      transform: scale(1.02);
+    }
+
+    .tier-ribbon {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold-gradient);
+      color: var(--wine-deep);
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 4px 14px;
+      border-radius: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .tier-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--wine-primary);
+      margin-top: 0.4rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .tier-concept {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 0.8rem;
+    }
+
+    .tier-price-box {
+      background: #FAF8F5;
+      padding: 0.85rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      border: 1px dashed rgba(197, 160, 89, 0.5);
+    }
+
+    .tier-price-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--wine-primary);
+    }
+
+    .tier-price-sub {
+      font-size: 0.76rem;
+      color: var(--gold-dark);
+      font-weight: 600;
+    }
+
+    /* Deck Controls */
+    .deck-controls {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+      background: rgba(22, 2, 5, 0.92);
+      backdrop-filter: blur(10px);
+      padding: 8px 18px;
+      border-radius: 30px;
+      border: 1px solid rgba(197, 160, 89, 0.3);
+      z-index: 1000;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+    }
+
+    .ctrl-btn {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(197, 160, 89, 0.3);
+      color: var(--gold-light);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+
+    .ctrl-btn:hover {
+      background: var(--gold-primary);
+      color: var(--wine-deep);
+      border-color: var(--gold-primary);
+    }
+
+    .slide-counter {
+      color: #E2D7C8;
+      font-size: 0.84rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      min-width: 60px;
+      text-align: center;
+    }
+
+    .slide-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.25);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .dot.active {
+      background: var(--gold-light);
+      width: 20px;
+      border-radius: 4px;
+    }
+
+    /* Dossier Mode */
+    body.dossier-mode {
+      overflow-y: auto;
+      background: #F4EFEA;
+    }
+
+    body.dossier-mode .deck-container {
+      height: auto;
+      padding: 90px 1.5rem 60px;
+      display: block;
+      background: transparent;
+    }
+
+    body.dossier-mode .slide {
+      position: static;
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+      height: auto;
+      max-height: none;
+      margin: 0 auto 2.5rem;
+      padding: 3rem;
+    }
+
+    body.dossier-mode .deck-controls {
+      display: none;
+    }
+
+    @media print {
+      .top-bar, .deck-controls {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF !important;
+      }
+      .slide {
+        page-break-after: always;
+        box-shadow: none !important;
+        border: 1px solid #CCC !important;
+        position: static !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+        height: auto !important;
+        margin-bottom: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="top-bar">
+    <div class="brand-group">
+      <a href="#" class="brand-logo">
+        <div class="brand-emblem">M</div>
+        <div class="brand-title">Martino <span>Wines</span></div>
+      </a>
+      <div class="ecosystem-pills">
+        <span class="eco-pill pill-author">👤 Máximo Gómez Saa</span>
+        <span class="eco-pill pill-mercury">💻 Mercury Code & Design</span>
+        <span class="eco-pill pill-mysterik">🎬 Mysterik Producciones</span>
+      </div>
+    </div>
+    <div class="nav-controls">
+      <button class="view-toggle" id="modeBtn" onclick="toggleViewMode()">
+        <span id="modeIcon">📄</span> <span id="modeText">Modo Informe Continuo</span>
+      </button>
+      <a href="Propuesta_Estrategica_Martino_Wines.pptx" download class="btn-action">
+        <span>📥</span> Descargar PowerPoint (.pptx)
+      </a>
+    </div>
+  </header>
+
+  <!-- Deck Slides Container -->
+  <main class="deck-container">
+
+    <!-- SLIDE 1: PORTADA EJECUTIVA -->
+    <section class="slide slide-hero active" data-index="1">
+      <div class="hero-pretitle">Propuesta Estratégica & Financiamiento Tecnológico</div>
+      <h1 class="hero-title">Alianza de Crecimiento <span>Martino Wines</span></h1>
+      <p class="hero-desc">
+        Proyectando a <strong>Máximo Gómez Saa</strong> como un recurso de alto valor para Martino Wines, 
+        articulando <strong>Mercury Code & Design</strong> (Tecnología y Tiendas Web) y <strong>Mysterik Producciones</strong> (Publicidad y Medios Audiovisuales) 
+        con presencia omnicanal activa en Guaymallén y Lobby del Hotel Princess.
+      </p>
+      <div class="hero-tags">
+        <span class="hero-tag">💻 Mercury Code & Design (Web)</span>
+        <span class="hero-tag">🎬 Mysterik Producciones (Publicidad)</span>
+        <span class="hero-tag">🏨 Lobby Hotel Princess & Vinoteca</span>
+        <span class="hero-tag">📦 Paisana Bebidas (Guaymallén)</span>
+      </div>
+      <div class="hero-footer">
+        <span><strong>Liderado por:</strong> Máximo Gómez Saa (Colaborador Estratégico)</span>
+        <span><strong>Ubicación:</strong> Mendoza, Argentina — 2026</span>
+        <span><strong>Carácter:</strong> Confidencial & Alianza Interna</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: MÁXIMO GÓMEZ SAA Y SU ECOSISTEMA -->
+    <section class="slide" data-index="2">
+      <div class="slide-kicker">Recurso Estratégico Interno</div>
+      <h2 class="slide-title">Máximo Gómez Saa: Un Activo Valioso y su Ecosistema Dual</h2>
+      <p class="slide-subtitle">
+        Más que un empleado convencional, pongo a disposición de Martino Wines mis equipos y capacidades especializadas 
+        en software y publicidad, brindando un servicio 360° con total sentido de pertenencia y lealtad a la bodega.
+      </p>
+
+      <div class="ecosystem-banner">
+        <div class="eco-card author-highlight">
+          <span class="card-badge badge-gold">Recurso Valioso</span>
+          <h3 class="card-title">Máximo Gómez Saa</h3>
+          <p class="card-desc">
+            Colaborador comprometido con el legado y excelencia de Martino Wines, con visión integral para articular tecnología, ventas y relaciones comerciales.
+          </p>
+          <ul class="card-list">
+            <li><strong>Lealtad in-house:</strong> Cuidado minucioso de la marca como miembro de la casa.</li>
+            <li><strong>Nexo comercial directo:</strong> Relación fluida con los puntos de venta físicos y hoteleros.</li>
+            <li><strong>Solución accesible:</strong> Esquema 'precio amigo' sin costos corporativos inflados.</li>
+          </ul>
+        </div>
+
+        <div class="eco-card">
+          <span class="card-badge badge-mercury">Brazo Tecnológico</span>
+          <h3 class="card-title">Mercury Code & Design</h3>
+          <p class="card-desc">
+            Equipo especializado en arquitectura digital, desarrollo web, comercio electrónico y plataformas de alta velocidad.
+          </p>
+          <ul class="card-list">
+            <li><strong>Tiendas web activas:</strong> Plataformas en desarrollo con pasarelas de pago listas.</li>
+            <li><strong>Espacios VIP para Martino:</strong> Banners fijos, pop-ups y catálogos interactivos.</li>
+            <li><strong>Soporte continuo:</strong> Mantenimiento, seguridad y optimización móvil 24/7.</li>
+          </ul>
+        </div>
+
+        <div class="eco-card">
+          <span class="card-badge badge-mysterik">Brazo Creativo</span>
+          <h3 class="card-title">Mysterik Producciones</h3>
+          <p class="card-desc">
+            Productora publicitaria enfocada en estética cinematográfica, fotografía de producto y campañas de alto impacto.
+          </p>
+          <ul class="card-list">
+            <li><strong>Producción audiovisual:</strong> Cobertura de inauguraciones, catas y eventos de lujo.</li>
+            <li><strong>Contenido para redes:</strong> Reels y TikToks de nivel internacional para las etiquetas.</li>
+            <li><strong>Branding refinado:</strong> Respeto total por la elegancia y tradición de Martino Wines.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: LOS DOS NODOS CLAVE EN MENDOZA -->
+    <section class="slide" data-index="3">
+      <div class="slide-kicker">Territorio Vigente</div>
+      <h2 class="slide-title">Dos Nodos Estratégicos Activos en Mendoza</h2>
+      <p class="slide-subtitle">
+        Contamos con dos bocas físicas y digitales en funcionamiento que abarcan tanto el gran volumen de consumo mendocino como el turismo internacional de alta gama.
+      </p>
+
+      <div class="grid-2">
+        <div class="node-card">
+          <div class="node-header">
+            <div class="node-icon">📦</div>
+            <div class="node-meta">
+              <h3>Tapón Moyano, Guaymallén</h3>
+              <span>Nodo Paisana Bebidas — Hub de Venta & Despacho</span>
+            </div>
+          </div>
+          <p class="card-desc">
+            Punto neurálgico en una de las zonas de mayor circulación comercial de Gran Mendoza. 
+            Combina retiro express físico con tienda web desarrollada por Mercury Code & Design.
+          </p>
+          <ul class="card-list">
+            <li><strong>Perfil de Consumo:</strong> Consumo familiar, reuniones sociales y compras ágiles por caja.</li>
+            <li><strong>Estrategia Martino:</strong> Posicionamiento destacado de líneas frescas como <em>Fruto</em> y <em>Martino Varietales</em>.</li>
+            <li><strong>Cobertura Mysterik:</strong> Producción de piezas visuales promocionando entregas rápidas y combos de inauguración.</li>
+          </ul>
+        </div>
+
+        <div class="node-card">
+          <div class="node-header">
+            <div class="node-icon">🏨</div>
+            <div class="node-meta">
+              <h3>25 de Mayo y Colón, Ciudad</h3>
+              <span>Lobby Hotel Princess & Vinoteca Princess</span>
+            </div>
+          </div>
+          <p class="card-desc">
+            Esquina dorada del centro mendocino. El lobby del Hotel Princess concentra turismo extranjero 
+            y ejecutivos de negocios, mientras que Vinoteca Princess es una referencia boutique especializada.
+          </p>
+          <ul class="card-list">
+            <li><strong>Perfil de Consumo:</strong> Turistas receptivos de alto ticket, visitantes corporativos y amantes del vino de autor.</li>
+            <li><strong>Estrategia Martino:</strong> Vitrina de lujo para líneas premium (<em>Superiore</em>, <em>Baldomir</em>) y varietales curiosos.</li>
+            <li><strong>Acción Sensorial:</strong> 'Copa de Bienvenida Martino' para huéspedes y degustaciones guiadas en la vinoteca.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: EL HITO DE INAUGURACIÓN -->
+    <section class="slide" data-index="4">
+      <div class="slide-kicker">Hito de Lanzamiento</div>
+      <h2 class="slide-title">Inauguración de Tiendas Web & Despliegue Publicitario</h2>
+      <p class="slide-subtitle">
+        Aprovecharemos el lanzamiento oficial de las plataformas web desarrolladas por Mercury Code & Design para posicionar a Martino Wines como la bodega insignia aliada.
+      </p>
+
+      <div class="grid-3">
+        <div class="feature-card">
+          <span class="card-badge badge-mysterik">Mysterik Producciones</span>
+          <h3 class="card-title">Campaña Audiovisual</h3>
+          <p class="card-desc">Filmación y fotografía profesional del evento, reseñas sensoriales de las etiquetas y entrevistas breves.</p>
+          <ul class="card-list">
+            <li>Storytelling: Tradición centenaria de 1901 unida a la vanguardia tecnológica.</li>
+            <li>Cápsulas dinámicas para Instagram y TikTok.</li>
+            <li>Contenido de alta calidad disponible para las redes de Martino.</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-wine">Activación Presencial</span>
+          <h3 class="card-title">Brindis en Vinoteca Princess</h3>
+          <p class="card-desc">Evento inaugural con copas de Martino Wines para invitados especiales, referentes gastronómicos y hoteleros.</p>
+          <ul class="card-list">
+            <li>Degustación guiada de líneas de alta gama.</li>
+            <li>Material gráfico físico con QR para compra digital inmediata.</li>
+            <li>Copa de bienvenida que deja una huella imborrable.</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-mercury">Mercury Code & Design</span>
+          <h3 class="card-title">Despliegue E-Commerce</h3>
+          <p class="card-desc">Visibilidad máxima en la tienda web desde el primer segundo de funcionamiento.</p>
+          <ul class="card-list">
+            <li>Banner principal exclusivo 'Bodega Patrocinadora'.</li>
+            <li>Cupón especial de lanzamiento para incentivar primeras compras.</li>
+            <li>Base de datos de compradores para recompras directas.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: LOS 4 FRENTES ESTRATÉGICOS -->
+    <section class="slide" data-index="5">
+      <div class="slide-kicker">Propuesta de Valor Integral</div>
+      <h2 class="slide-title">Los 4 Frentes Estratégicos de Interés para Martino</h2>
+      <p class="slide-subtitle">
+        Una alianza integral pensada para responder a las prioridades directivas de la bodega: imagen, legado, ventas directas y expansión de canales.
+      </p>
+
+      <div class="grid-4">
+        <div class="pillar-box">
+          <div class="pillar-num">01</div>
+          <h3 class="pillar-title">Imagen como Actor Local</h3>
+          <p class="card-desc">Consolidar a Martino Wines en el circuito urbano y turístico de Mendoza, vinculándola con dinamismo, calidad y vanguardia.</p>
+        </div>
+
+        <div class="pillar-box">
+          <div class="pillar-num">02</div>
+          <h3 class="pillar-title">Trayectoria & Respaldo a Máximo</h3>
+          <p class="card-desc">Apoyar a su propio colaborador proyecta liderazgo humano y Responsabilidad Social Empresaria, sumando prestigio al legado de la bodega.</p>
+        </div>
+
+        <div class="pillar-box">
+          <div class="pillar-num">03</div>
+          <h3 class="pillar-title">Flujo de Clientes & Ventas</h3>
+          <p class="card-desc">Atracción de compras mediante promociones web dirigidas y la copa de cortesía que transforma huéspedes en compradores directos.</p>
+        </div>
+
+        <div class="pillar-box">
+          <div class="pillar-num">04</div>
+          <h3 class="pillar-title">Aterrizaje en HORECA & B2B</h3>
+          <p class="card-desc">Puente comercial para colocar los vinos de Martino en restaurantes, hoteles y distribuidoras aliadas a través de nuestra solución técnica.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: DETALLE FRENTES 1 Y 2 -->
+    <section class="slide" data-index="6">
+      <div class="slide-kicker">Pilares Institucionales</div>
+      <h2 class="slide-title">Frente 1 & 2: Presencia Territorial y el Valor de Máximo</h2>
+      <p class="slide-subtitle">
+        Cómo esta colaboración refuerza el posicionamiento de la bodega en Mendoza y potencia la cultura de empoderamiento interno.
+      </p>
+
+      <div class="grid-2">
+        <div class="feature-card">
+          <span class="card-badge badge-wine">Frente 1: Territorio & Prestigio</span>
+          <h3 class="card-title">La Bodega en el Corazón Urbano</h3>
+          <p class="card-desc">
+            Aunque la bodega histórica reside en Mayor Drummond y sus viñedos en Agrelo, el 70% de las decisiones de compra turística se concentran en la Ciudad de Mendoza.
+          </p>
+          <ul class="card-list">
+            <li><strong>Vitrina Turística Permanente:</strong> Los viajeros que llegan al Hotel Princess conocen Martino desde su llegada.</li>
+            <li><strong>Difusión de Varietales Curiosos:</strong> Fichas interactivas explicadas de forma didáctica por Mercury Code & Design.</li>
+            <li><strong>Banners Estratégicos:</strong> Presencia permanente en la tienda web sin costos adicionales de pauta.</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-gold">Frente 2: Talento & Legado</span>
+          <h3 class="card-title">Invertir en Nuestro Propio Equipo</h3>
+          <p class="card-desc">
+            Las empresas más admiradas no buscan todo afuera; potencian a sus colaboradores para construir capacidades diferenciales desde adentro.
+          </p>
+          <ul class="card-list">
+            <li><strong>Compromiso Genuino:</strong> Conozco la bodega, su historia y sus estándares de calidad como nadie de afuera podría hacerlo.</li>
+            <li><strong>Caso de Éxito de Innovación:</strong> Martino Wines demuestra modernidad y liderazgo al auspiciar una solución tecnológica y publicitaria nacida en su seno.</li>
+            <li><strong>Departamento Digital Exclusivo:</strong> Martino obtiene un equipo de desarrollo y medios comprometido a un costo accesible.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: DETALLE FRENTES 3 Y 4 -->
+    <section class="slide" data-index="7">
+      <div class="slide-kicker">Pilares Comerciales</div>
+      <h2 class="slide-title">Frente 3 & 4: Monetización Directa y Conexión HORECA</h2>
+      <p class="slide-subtitle">
+        Mecanismos de conversión comercial inmediata y apertura de nuevos canales gastronómicos y de distribución.
+      </p>
+
+      <div class="grid-2">
+        <div class="feature-card">
+          <span class="card-badge badge-wine">Frente 3: Flujos de Venta</span>
+          <h3 class="card-title">De la Degustación a la Botella</h3>
+          <p class="card-desc">
+            Unimos la experiencia presencial en el hotel y la vinoteca con la compra digital inmediata.
+          </p>
+          <ul class="card-list">
+            <li><strong>Activación 'Copa de Vino':</strong> Genera el primer contacto sensorial y deriva a compras directas de botellas.</li>
+            <li><strong>Cupones Exclusivos:</strong> Beneficios para huéspedes y clientes habituales de Paisana Bebidas.</li>
+            <li><strong>Logística Veloz:</strong> Retiro inmediato en punto físico o entrega rápida en Gran Mendoza.</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-gold">Frente 4: HORECA & B2B</span>
+          <h3 class="card-title">Aterrizaje en Nuevas Cartas</h3>
+          <p class="card-desc">
+            Nuestros vínculos comerciales con el sector hotelero y de distribución abren puertas directas a la gastronomía mendocina.
+          </p>
+          <ul class="card-list">
+            <li><strong>Puente con Restaurantes:</strong> Contacto directo para incorporar etiquetas en cartas gastronómicas.</li>
+            <li><strong>Distribución Asociada:</strong> Vínculo con redes comerciales de Paisana Bebidas.</li>
+            <li><strong>Módulo B2B Accesible:</strong> Plataforma web de pedidos simplificados para negocios gastronómicos.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 8: ACCIONES CONCRETAS GANA-GANA -->
+    <section class="slide" data-index="8">
+      <div class="slide-kicker">Activaciones Inmediatas</div>
+      <h2 class="slide-title">Mecánicas Concretas 'Gana-Gana' Listas para Ejecutar</h2>
+      <p class="slide-subtitle">
+        Acciones tangibles que comenzarán a funcionar desde el primer día, diseñadas para generar resultados comerciales y alto prestigio.
+      </p>
+
+      <div class="grid-4">
+        <div class="feature-card">
+          <span class="card-badge badge-gold">Sensorial</span>
+          <h3 class="card-title">Copa de Bienvenida</h3>
+          <p class="card-desc">Voucher de cortesía para huéspedes en Hotel Princess para degustar Martino en Vinoteca Princess.</p>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-mercury">Digital</span>
+          <h3 class="card-title">Vitrina Principal Web</h3>
+          <p class="card-desc">Posición #1 y banner exclusivo en las tiendas web de Mercury Code & Design para Martino Wines.</p>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-wine">Eventos</span>
+          <h3 class="card-title">Catas Guiadas</h3>
+          <p class="card-desc">Degustaciones técnicas mensuales en la cava de Vinoteca Princess para público selecto y turistas VIP.</p>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-mysterik">Audiovisual</span>
+          <h3 class="card-title">Cobertura Mysterik</h3>
+          <p class="card-desc">Producción continua de fotos y videos de cada activación, aportando material de lujo a Martino.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 9: SERVICIOS INTEGRALES DEL ECOSISTEMA -->
+    <section class="slide" data-index="9">
+      <div class="slide-kicker">Capacidades del Ecosistema</div>
+      <h2 class="slide-title">Servicios Integrados de Mercury Code & Design y Mysterik</h2>
+      <p class="slide-subtitle">
+        Una solución profesional completa que cubre desde la infraestructura digital de software hasta la producción de medios publicitarios.
+      </p>
+
+      <div class="grid-4">
+        <div class="feature-card">
+          <span class="card-badge badge-mercury">Mercury</span>
+          <h3 class="card-title">Desarrollo Web & Tiendas</h3>
+          <p class="card-desc">Plataformas e-commerce veloces, pasarelas de cobro seguras y adaptabilidad total para teléfonos móviles.</p>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-mysterik">Mysterik</span>
+          <h3 class="card-title">Publicidad & Audiovisual</h3>
+          <p class="card-desc">Fotografía de botella de alta estética, filmación de reels cinematográficos y cobertura de eventos y catas.</p>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-mercury">Mercury</span>
+          <h3 class="card-title">Gestión de Espacios Web</h3>
+          <p class="card-desc">Banners promocionales preferenciales, pop-ups de bienvenida y páginas de aterrizaje (landing pages) exclusivas.</p>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-wine">Máximo Gómez Saa</span>
+          <h3 class="card-title">Vinculaciones & Ventas</h3>
+          <p class="card-desc">Coordinación directa de stock en los puntos físicos, acuerdos con restaurantes y seguimiento de compras.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 10: ESQUEMAS FINANCIEROS Y PRECIO AMIGO -->
+    <section class="slide" data-index="10">
+      <div class="slide-kicker">Propuesta de Financiamiento</div>
+      <h2 class="slide-title">Estructura Flexible: Subcontratación a 'Precio Amigo'</h2>
+      <p class="slide-subtitle">
+        Modelos diseñados con total honestidad y transparencia para adecuarse a la comodidad financiera de Martino Wines.
+      </p>
+
+      <div class="grid-3">
+        <div class="tier-card featured">
+          <div class="tier-ribbon">Recomendada</div>
+          <h3 class="tier-name">Alianza Híbrida</h3>
+          <p class="tier-concept">Inversión tecnológica accesible + canje de producto para activaciones.</p>
+          <div class="tier-price-box">
+            <div class="tier-price-title">Costo Accesible + Vino</div>
+            <div class="tier-price-sub">Mínimo impacto de caja para la bodega</div>
+          </div>
+          <ul class="card-list">
+            <li>Aporte inicial reducido para servidores y mantenimiento web.</li>
+            <li>Cajas de vino asignadas a las degustaciones en Vinoteca Princess.</li>
+            <li>Comisión mínima por botella vendida a través del e-commerce.</li>
+          </ul>
+        </div>
+
+        <div class="tier-card">
+          <h3 class="tier-name">Fee Mensual Amigo</h3>
+          <p class="tier-concept">Subcontratación fija como servicio mensual integral.</p>
+          <div class="tier-price-box">
+            <div class="tier-price-title">Fee Fijo Acordado</div>
+            <div class="tier-price-sub">Tarifa de colaborador muy por debajo de agencias</div>
+          </div>
+          <ul class="card-list">
+            <li>Desarrollo web continuo y soporte con Mercury Code & Design.</li>
+            <li>Banners y espacios destacados fijos garantizados.</li>
+            <li>Cobertura mensual de contenidos y eventos con Mysterik Producciones.</li>
+          </ul>
+        </div>
+
+        <div class="tier-card">
+          <h3 class="tier-name">Financiamiento por Hitos</h3>
+          <p class="tier-concept">Pagos escalonados según metas y resultados verificables.</p>
+          <div class="tier-price-box">
+            <div class="tier-price-title">3 Tramos Escalonados</div>
+            <div class="tier-price-sub">Cero riesgo para Martino Wines</div>
+          </div>
+          <ul class="card-list">
+            <li><strong>Hito 1:</strong> Inauguración web con cobertura completa de Mysterik.</li>
+            <li><strong>Hito 2:</strong> Activación de la copa de cortesía en Hotel Princess.</li>
+            <li><strong>Hito 3:</strong> Primeras vinculaciones B2B con restaurantes/distribuidores.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 11: COMPARATIVA CON AGENCIA EXTERNA -->
+    <section class="slide" data-index="11">
+      <div class="slide-kicker">Análisis Costo-Beneficio</div>
+      <h2 class="slide-title">¿Por Qué Aliarse con Máximo Supera a Cualquier Agencia?</h2>
+      <p class="slide-subtitle">
+        Una comparativa transparente entre contratar agencias externas y trabajar con un recurso interno de confianza.
+      </p>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 24%;">Aspecto Evaluado</th>
+              <th style="width: 38%;">Agencias Tradicionales Externas</th>
+              <th class="col-destacada" style="width: 38%;">Máximo Gómez Saa (Mercury + Mysterik)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Costo Financiero</strong></td>
+              <td>Tarifas en dólares, fees rígidos y cobro por cada cambio de código o video.</td>
+              <td class="cell-highlight"><strong>'Precio amigo' altamente accesible</strong>, con posibilidad de canje en producto/vino.</td>
+            </tr>
+            <tr>
+              <td><strong>Tiendas Web & Tráfico</strong></td>
+              <td>Solo desarrollan el sitio. No poseen tiendas propias ni garantizan compradores locales.</td>
+              <td class="cell-highlight"><strong>Tiendas web activas y propias</strong> con vitrina preferencial para Martino Wines.</td>
+            </tr>
+            <tr>
+              <td><strong>Puntos Físicos en Mendoza</strong></td>
+              <td>Cero presencia en el terreno. Desconectados del circuito local mendocino.</td>
+              <td class="cell-highlight"><strong>Dos bocas reales:</strong> Guaymallén (Paisana) y Ciudad (Hotel Princess / Vinoteca Princess).</td>
+            </tr>
+            <tr>
+              <td><strong>Compromiso & Pertenencia</strong></td>
+              <td>Trato impersonal; Martino es una cuenta más entre docenas de clientes.</td>
+              <td class="cell-highlight"><strong>Compromiso de equipo:</strong> pasión, lealtad y orgullo por el legado de Martino Wines.</td>
+            </tr>
+            <tr>
+              <td><strong>Ventas B2B e Inserción</strong></td>
+              <td>No gestionan nexos con restaurantes, hoteles ni distribuidores.</td>
+              <td class="cell-highlight"><strong>Gestión comercial activa</strong> para colocar los vinos en nuevas cartas y redes.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SLIDE 12: HOJA DE RUTA Y CIERRE -->
+    <section class="slide slide-hero" data-index="12">
+      <div class="hero-pretitle">El Próximo Paso</div>
+      <h2 class="hero-title" style="font-size: 2.35rem;">Hoja de Ruta: Hacia el Lanzamiento Oficial</h2>
+      <p class="hero-desc" style="max-width: 820px; margin-bottom: 1.4rem;">
+        Un plan de acción claro y estructurado en 4 semanas para comenzar a trabajar de inmediato.
+      </p>
+
+      <div style="text-align: left; max-width: 800px; margin: 0 auto 1.8rem; background: rgba(255, 255, 255, 0.05); padding: 1.4rem 2rem; border-radius: var(--radius); border: 1px solid rgba(197, 160, 89, 0.3);">
+        <p style="color: var(--gold-light); margin-bottom: 0.5rem;"><strong>Semana 1:</strong> Acuerdo de modalidad de colaboración y selección de etiquetas protagonistas con la dirección.</p>
+        <p style="color: #E2D7C8; margin-bottom: 0.5rem;"><strong>Semana 2:</strong> Mercury Code & Design carga catálogos, banners y cupones de lanzamiento en las webs.</p>
+        <p style="color: #E2D7C8; margin-bottom: 0.5rem;"><strong>Semana 3:</strong> Mysterik Producciones produce el contenido audiovisual y se activa la copa de bienvenida en Hotel Princess.</p>
+        <p style="color: var(--gold-light);"><strong>Semana 4:</strong> Inauguración oficial de las tiendas web con brindis en Vinoteca Princess y campaña en redes.</p>
+      </div>
+
+      <div style="font-family: 'Playfair Display', serif; font-style: italic; color: var(--gold-light); font-size: 1.15rem; margin-bottom: 1.4rem;">
+        «Mi meta es que Martino Wines brille en cada canal digital y físico, aportando todo mi conocimiento y el de mis equipos para construir un legado conjunto.»
+      </div>
+
+      <p style="font-size: 0.95rem; color: #FFFFFF;">
+        <strong>Máximo Gómez Saa · Mercury Code & Design · Mysterik Producciones</strong><br>
+        <span style="color: var(--gold-light); font-size: 0.85rem;">Quedo a su entera disposición para iniciar cuando ustedes lo dispongan. ¡Muchas gracias!</span>
+      </p>
+    </section>
+
+  </main>
+
+  <!-- Bottom Navigation Controller -->
+  <footer class="deck-controls">
+    <button class="ctrl-btn" id="prevBtn" onclick="prevSlide()" title="Diapositiva Anterior (Flecha Izquierda)">❮</button>
+    <div class="slide-counter" id="slideCounter">1 / 12</div>
+    <div class="slide-dots" id="dotsContainer"></div>
+    <button class="ctrl-btn" id="nextBtn" onclick="nextSlide()" title="Siguiente Diapositiva (Flecha Derecha / Espacio)">❯</button>
+  </footer>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const totalSlides = slides.length;
+    const dotsContainer = document.getElementById('dotsContainer');
+    const slideCounter = document.getElementById('slideCounter');
+    let isDossierMode = false;
+
+    for (let i = 0; i < totalSlides; i++) {
+      const dot = document.createElement('div');
+      dot.classList.add('dot');
+      if (i === 0) dot.classList.add('active');
+      dot.addEventListener('click', () => goToSlide(i));
+      dotsContainer.appendChild(dot);
+    }
+    const dots = document.querySelectorAll('.dot');
+
+    function updateSlide() {
+      slides.forEach((s, idx) => {
+        s.classList.toggle('active', idx === currentSlide);
+      });
+      dots.forEach((d, idx) => {
+        d.classList.toggle('active', idx === currentSlide);
+      });
+      slideCounter.textContent = `${currentSlide + 1} / ${totalSlides}`;
+      window.scrollTo(0, 0);
+    }
+
+    function nextSlide() {
+      if (currentSlide < totalSlides - 1) {
+        currentSlide++;
+        updateSlide();
+      }
+    }
+
+    function prevSlide() {
+      if (currentSlide > 0) {
+        currentSlide--;
+        updateSlide();
+      }
+    }
+
+    function goToSlide(idx) {
+      if (idx >= 0 && idx < totalSlides) {
+        currentSlide = idx;
+        updateSlide();
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (isDossierMode) return;
+      if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') {
+        e.preventDefault();
+        nextSlide();
+      } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+        e.preventDefault();
+        prevSlide();
+      } else if (e.key === 'Home') {
+        e.preventDefault();
+        goToSlide(0);
+      } else if (e.key === 'End') {
+        e.preventDefault();
+        goToSlide(totalSlides - 1);
+      }
+    });
+
+    function toggleViewMode() {
+      isDossierMode = !isDossierMode;
+      document.body.classList.toggle('dossier-mode', isDossierMode);
+      const modeIcon = document.getElementById('modeIcon');
+      const modeText = document.getElementById('modeText');
+      if (isDossierMode) {
+        modeIcon.textContent = "📽️";
+        modeText.textContent = "Modo Presentación Diapositivas";
+      } else {
+        modeIcon.textContent = "📄";
+        modeText.textContent = "Modo Informe Continuo";
+        updateSlide();
+      }
+    }
+  </script>
+</body>
+</html>
