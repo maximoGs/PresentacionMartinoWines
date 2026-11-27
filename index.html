@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Martino Wines × Máximo Gómez Saa | Alianza Tecnológica & Publicitaria</title>
+  <title>Martino Wines | Innovación Tecnológica, Gastronómica y Expansión Omnicanal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -19,6 +19,7 @@
       --gold-gradient: linear-gradient(135deg, #E6C280 0%, #C5A059 50%, #9E7B35 100%);
       --mercury-blue: #1E3A5F;
       --mysterik-violet: #4A154B;
+      --craft-amber: #7C3F1D;
       --bg-cream: #FAF8F5;
       --text-dark: #1E2023;
       --text-muted: #5F656F;
@@ -65,7 +66,8 @@
     .brand-group {
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 14px;
+      flex-wrap: wrap;
     }
 
     .brand-logo {
@@ -109,11 +111,11 @@
     }
 
     .eco-pill {
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       padding: 4px 10px;
       border-radius: 14px;
       font-weight: 600;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
     }
 
     .pill-mercury {
@@ -126,6 +128,12 @@
       background: rgba(74, 21, 75, 0.35);
       border: 1px solid rgba(216, 112, 147, 0.4);
       color: #F472B6;
+    }
+
+    .pill-gastro {
+      background: rgba(124, 63, 29, 0.35);
+      border: 1px solid rgba(230, 162, 100, 0.45);
+      color: #FDBA74;
     }
 
     .pill-author {
@@ -200,11 +208,11 @@
       width: 90vw;
       max-width: 1220px;
       height: calc(100vh - 124px);
-      max-height: 720px;
+      max-height: 730px;
       background: #FFFFFF;
       border-radius: var(--radius);
       box-shadow: var(--shadow-lg);
-      padding: 2.3rem 2.8rem;
+      padding: 2.1rem 2.7rem;
       display: flex;
       flex-direction: column;
       opacity: 0;
@@ -224,12 +232,12 @@
 
     /* Slide Header */
     .slide-kicker {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--gold-dark);
-      margin-bottom: 0.3rem;
+      margin-bottom: 0.25rem;
       display: flex;
       align-items: center;
       gap: 8px;
@@ -245,33 +253,33 @@
 
     .slide-title {
       font-family: 'Playfair Display', serif;
-      font-size: 1.95rem;
+      font-size: 1.88rem;
       color: var(--wine-primary);
-      margin-bottom: 0.4rem;
-      line-height: 1.25;
+      margin-bottom: 0.35rem;
+      line-height: 1.24;
       font-weight: 700;
     }
 
     .slide-subtitle {
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       color: var(--text-muted);
-      margin-bottom: 1.3rem;
-      max-width: 920px;
-      line-height: 1.5;
+      margin-bottom: 1.15rem;
+      max-width: 960px;
+      line-height: 1.48;
     }
 
     /* Grids */
     .grid-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 1.4rem;
+      gap: 1.3rem;
       flex: 1;
     }
 
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 1.2rem;
+      gap: 1.15rem;
       flex: 1;
     }
 
@@ -279,7 +287,7 @@
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       grid-template-rows: repeat(2, 1fr);
-      gap: 1.15rem;
+      gap: 1.1rem;
       flex: 1;
     }
 
@@ -288,7 +296,7 @@
       background: #FFFFFF;
       border-radius: var(--radius);
       border: 1px solid #ECE4DA;
-      padding: 1.3rem;
+      padding: 1.25rem;
       box-shadow: var(--shadow-sm);
       transition: var(--transition);
       display: flex;
@@ -306,11 +314,11 @@
       display: inline-block;
       padding: 3px 10px;
       border-radius: 12px;
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       font-weight: 700;
       letter-spacing: 0.5px;
       text-transform: uppercase;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.45rem;
       align-self: flex-start;
     }
 
@@ -338,22 +346,28 @@
       border: 1px solid rgba(74, 21, 75, 0.3);
     }
 
+    .badge-craft {
+      background: rgba(124, 63, 29, 0.12);
+      color: #7C3F1D;
+      border: 1px solid rgba(124, 63, 29, 0.3);
+    }
+
     .card-title {
       font-family: 'Playfair Display', serif;
-      font-size: 1.18rem;
+      font-size: 1.15rem;
       font-weight: 700;
       color: var(--wine-primary);
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.45rem;
       display: flex;
       align-items: center;
       gap: 8px;
     }
 
     .card-desc {
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       color: #4A4E57;
-      margin-bottom: 0.7rem;
-      line-height: 1.5;
+      margin-bottom: 0.65rem;
+      line-height: 1.48;
     }
 
     .card-list {
@@ -362,11 +376,11 @@
     }
 
     .card-list li {
-      font-size: 0.82rem;
+      font-size: 0.81rem;
       color: #333;
       padding: 3px 0 3px 16px;
       position: relative;
-      line-height: 1.45;
+      line-height: 1.42;
     }
 
     .card-list li::before {
@@ -376,6 +390,18 @@
       position: absolute;
       left: 2px;
       top: -1px;
+    }
+
+    /* Subtle Indirect Quote Box */
+    .subtle-hint {
+      margin-top: 0.9rem;
+      padding: 0.65rem 1rem;
+      background: linear-gradient(90deg, rgba(197, 160, 89, 0.12) 0%, rgba(250, 248, 245, 0.6) 100%);
+      border-left: 3px solid var(--gold-primary);
+      border-radius: 0 8px 8px 0;
+      font-size: 0.8rem;
+      color: var(--wine-primary);
+      font-style: italic;
     }
 
     /* Hero Slide (Slide 1) */
@@ -403,8 +429,8 @@
 
     .hero-pretitle {
       font-family: 'Cinzel', serif;
-      font-size: 0.88rem;
-      letter-spacing: 4px;
+      font-size: 0.85rem;
+      letter-spacing: 3.5px;
       color: var(--gold-light);
       text-transform: uppercase;
       margin-bottom: 0.8rem;
@@ -412,12 +438,12 @@
 
     .hero-title {
       font-family: 'Playfair Display', serif;
-      font-size: 2.75rem;
+      font-size: 2.65rem;
       font-weight: 700;
       color: #FFFFFF;
       line-height: 1.2;
       margin-bottom: 1rem;
-      max-width: 950px;
+      max-width: 960px;
     }
 
     .hero-title span {
@@ -427,37 +453,38 @@
     }
 
     .hero-desc {
-      font-size: 1rem;
+      font-size: 0.98rem;
       color: #E2D7C8;
-      max-width: 880px;
-      margin-bottom: 1.6rem;
+      max-width: 900px;
+      margin-bottom: 1.5rem;
       line-height: 1.65;
     }
 
     .hero-tags {
       display: flex;
-      gap: 12px;
+      gap: 10px;
       justify-content: center;
       flex-wrap: wrap;
-      margin-bottom: 1.8rem;
+      margin-bottom: 1.7rem;
+      max-width: 980px;
     }
 
     .hero-tag {
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(197, 160, 89, 0.4);
-      padding: 6px 14px;
+      padding: 5px 13px;
       border-radius: 20px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--gold-light);
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
     }
 
     .hero-footer {
-      font-size: 0.82rem;
+      font-size: 0.81rem;
       color: #A39682;
       border-top: 1px solid rgba(197, 160, 89, 0.2);
       padding-top: 1rem;
-      width: 85%;
+      width: 86%;
       display: flex;
       justify-content: space-between;
     }
@@ -465,14 +492,14 @@
     /* Ecosystem Banner in Slide 2 */
     .ecosystem-banner {
       display: grid;
-      grid-template-columns: 1.2fr 1fr 1fr;
-      gap: 1.2rem;
+      grid-template-columns: 1.15fr 1fr 1fr;
+      gap: 1.15rem;
       flex: 1;
     }
 
     .eco-card {
       border-radius: var(--radius);
-      padding: 1.4rem;
+      padding: 1.3rem;
       background: #FFFFFF;
       border: 1.5px solid #EAE3D9;
       display: flex;
@@ -485,11 +512,11 @@
       border: 2px solid var(--gold-primary);
     }
 
-    /* Node Location Cards (Slide 3) */
+    /* Node Location Cards */
     .node-card {
       border: 1.5px solid #E5DCCF;
       border-radius: var(--radius);
-      padding: 1.5rem;
+      padding: 1.4rem;
       background: #FFFFFF;
       display: flex;
       flex-direction: column;
@@ -511,39 +538,39 @@
       display: flex;
       align-items: center;
       gap: 14px;
-      margin-bottom: 0.8rem;
+      margin-bottom: 0.75rem;
     }
 
     .node-icon {
-      width: 46px;
-      height: 46px;
+      width: 44px;
+      height: 44px;
       border-radius: 10px;
       background: rgba(74, 14, 23, 0.08);
       display: flex;
       align-items: center;
       justify-content: center;
       color: var(--wine-primary);
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       border: 1px solid rgba(74, 14, 23, 0.15);
     }
 
     .node-meta h3 {
       font-family: 'Playfair Display', serif;
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       color: var(--wine-primary);
     }
 
     .node-meta span {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--gold-dark);
       font-weight: 600;
       display: block;
     }
 
-    /* 4 Pillars Presentation (Slide 5) */
+    /* 4 Pillars Presentation */
     .pillar-box {
       border-radius: var(--radius);
-      padding: 1.3rem;
+      padding: 1.25rem;
       background: #FAFAFA;
       border: 1px solid #ECE7E1;
       display: flex;
@@ -564,17 +591,17 @@
       top: 10px;
       right: 14px;
       font-family: 'Cinzel', serif;
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       font-weight: 900;
       color: rgba(197, 160, 89, 0.4);
     }
 
     .pillar-title {
       font-family: 'Playfair Display', serif;
-      font-size: 1.12rem;
+      font-size: 1.1rem;
       font-weight: 700;
       color: var(--wine-primary);
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.4rem;
       padding-right: 25px;
     }
 
@@ -590,17 +617,17 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.86rem;
+      font-size: 0.83rem;
     }
 
     th {
       background: var(--wine-primary);
       color: #FFFFFF;
       text-align: left;
-      padding: 12px 16px;
+      padding: 11px 15px;
       font-family: 'Playfair Display', serif;
       font-weight: 600;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
     }
 
     th.col-destacada {
@@ -610,7 +637,7 @@
     }
 
     td {
-      padding: 11px 16px;
+      padding: 10px 15px;
       border-bottom: 1px solid #EFEAE3;
       color: #444;
       vertical-align: middle;
@@ -632,7 +659,7 @@
     .tier-card {
       border: 1.5px solid #E5DCCF;
       border-radius: var(--radius);
-      padding: 1.5rem;
+      padding: 1.4rem;
       background: #FFFFFF;
       display: flex;
       flex-direction: column;
@@ -644,7 +671,7 @@
     .tier-card.featured {
       border: 2px solid var(--gold-primary);
       box-shadow: 0 12px 30px rgba(74, 14, 23, 0.12);
-      transform: scale(1.02);
+      transform: scale(1.015);
     }
 
     .tier-ribbon {
@@ -654,7 +681,7 @@
       transform: translateX(-50%);
       background: var(--gold-gradient);
       color: var(--wine-deep);
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       font-weight: 800;
       padding: 4px 14px;
       border-radius: 12px;
@@ -664,35 +691,35 @@
 
     .tier-name {
       font-family: 'Playfair Display', serif;
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       font-weight: 700;
       color: var(--wine-primary);
-      margin-top: 0.4rem;
-      margin-bottom: 0.35rem;
+      margin-top: 0.35rem;
+      margin-bottom: 0.3rem;
     }
 
     .tier-concept {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--text-muted);
-      margin-bottom: 0.8rem;
+      margin-bottom: 0.75rem;
     }
 
     .tier-price-box {
       background: #FAF8F5;
-      padding: 0.85rem;
+      padding: 0.75rem;
       border-radius: 8px;
-      margin-bottom: 1rem;
+      margin-bottom: 0.9rem;
       border: 1px dashed rgba(197, 160, 89, 0.5);
     }
 
     .tier-price-title {
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       font-weight: 700;
       color: var(--wine-primary);
     }
 
     .tier-price-sub {
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       color: var(--gold-dark);
       font-weight: 600;
     }
@@ -786,7 +813,7 @@
       height: auto;
       max-height: none;
       margin: 0 auto 2.5rem;
-      padding: 3rem;
+      padding: 2.8rem;
     }
 
     body.dossier-mode .deck-controls {
@@ -824,9 +851,10 @@
         <div class="brand-title">Martino <span>Wines</span></div>
       </a>
       <div class="ecosystem-pills">
-        <span class="eco-pill pill-author">👤 Máximo Gómez Saa</span>
-        <span class="eco-pill pill-mercury">💻 Mercury Code & Design</span>
+        <span class="eco-pill pill-author">✨ Trayectoria & Visión Interna · Máximo Gómez Saá</span>
+        <span class="eco-pill pill-mercury">💻 Mercury Code & Design + IA</span>
         <span class="eco-pill pill-mysterik">🎬 Mysterik Producciones</span>
+        <span class="eco-pill pill-gastro">🥩 Frío, Ahumador Curo & Discord Voz</span>
       </div>
     </div>
     <div class="nav-controls">
@@ -844,83 +872,213 @@
 
     <!-- SLIDE 1: PORTADA EJECUTIVA -->
     <section class="slide slide-hero active" data-index="1">
-      <div class="hero-pretitle">Propuesta Estratégica & Financiamiento Tecnológico</div>
-      <h1 class="hero-title">Alianza de Crecimiento <span>Martino Wines</span></h1>
+      <div class="hero-pretitle">Financiamiento Tecnológico, Infraestructura Gastronómica & Expansión Omnicanal</div>
+      <h1 class="hero-title">Verticales de Valor que Nacen <span>Desde Adentro</span></h1>
       <p class="hero-desc">
-        Proyectando a <strong>Máximo Gómez Saa</strong> como un recurso de alto valor para Martino Wines, 
-        articulando <strong>Mercury Code & Design</strong> (Tecnología y Tiendas Web) y <strong>Mysterik Producciones</strong> (Publicidad y Medios Audiovisuales) 
-        con presencia omnicanal activa en Guaymallén y Lobby del Hotel Princess.
+        Una articulación orgánica entre desarrollo de software e Inteligencia Artificial (<strong>Mercury Code & Design</strong>), 
+        producción publicitaria (<strong>Mysterik Producciones</strong>), puntos comerciales en Mendoza y mejoras tangibles en el restaurante: 
+        <strong>cámara frigorífica con materiales propios</strong>, <strong>cabaña de ahumado de charcutería en barrica Curo Wines</strong> 
+        y <strong>coordinación Cocina–Salón mediante Discord por voz</strong>.
       </p>
       <div class="hero-tags">
-        <span class="hero-tag">💻 Mercury Code & Design (Web)</span>
-        <span class="hero-tag">🎬 Mysterik Producciones (Publicidad)</span>
-        <span class="hero-tag">🏨 Lobby Hotel Princess & Vinoteca</span>
-        <span class="hero-tag">📦 Paisana Bebidas (Guaymallén)</span>
+        <span class="hero-tag">🤖 Inteligencia Artificial & Software</span>
+        <span class="hero-tag">❄️ Cámara Frigorífica (Inversión de Materiales)</span>
+        <span class="hero-tag">🛢️ Ahumador en Barrica Curo Wines (Charcutería)</span>
+        <span class="hero-tag">🎧 Discord Voz Cocina–Salón</span>
+        <span class="hero-tag">🏨 Hotel Princess & Paisana Bebidas</span>
       </div>
       <div class="hero-footer">
-        <span><strong>Liderado por:</strong> Máximo Gómez Saa (Colaborador Estratégico)</span>
-        <span><strong>Ubicación:</strong> Mendoza, Argentina — 2026</span>
-        <span><strong>Carácter:</strong> Confidencial & Alianza Interna</span>
+        <span><strong>Iniciativa presentada por:</strong> Máximo Gómez Saá</span>
+        <span><strong>Origen:</strong> Experiencia & Recorrido en Martino Wines</span>
+        <span><strong>Mendoza, Argentina — 2026</strong></span>
       </div>
     </section>
 
-    <!-- SLIDE 2: MÁXIMO GÓMEZ SAA Y SU ECOSISTEMA -->
+    <!-- SLIDE 2: LA VENTAJA SILENCIOSA DEL RECORRIDO INTERNO Y ECOSISTEMA -->
     <section class="slide" data-index="2">
-      <div class="slide-kicker">Recurso Estratégico Interno</div>
-      <h2 class="slide-title">Máximo Gómez Saa: Un Activo Valioso y su Ecosistema Dual</h2>
+      <div class="slide-kicker">Sinergia Orgánica & Trayectoria</div>
+      <h2 class="slide-title">Cuando el Conocimiento Diario de la Bodega se Une a la Tecnología</h2>
       <p class="slide-subtitle">
-        Más que un empleado convencional, pongo a disposición de Martino Wines mis equipos y capacidades especializadas 
-        en software y publicidad, brindando un servicio 360° con total sentido de pertenencia y lealtad a la bodega.
+        Las soluciones más efectivas rara vez provienen de consultores ajenos a la rutina de la bodega; suelen emerger 
+        naturalmente de quienes conocen el ritmo del salón, la cocina, la cava y la identidad de cada etiqueta.
       </p>
 
       <div class="ecosystem-banner">
         <div class="eco-card author-highlight">
-          <span class="card-badge badge-gold">Recurso Valioso</span>
-          <h3 class="card-title">Máximo Gómez Saa</h3>
+          <span class="card-badge badge-gold">Perspectiva Interna</span>
+          <h3 class="card-title">El Valor del Recorrido en Martino</h3>
           <p class="card-desc">
-            Colaborador comprometido con el legado y excelencia de Martino Wines, con visión integral para articular tecnología, ventas y relaciones comerciales.
+            Caminar la operación cotidiana permite identificar dónde una pequeña mejora técnica o un material disponible se transforma en un activo duradero para la bodega.
           </p>
           <ul class="card-list">
-            <li><strong>Lealtad in-house:</strong> Cuidado minucioso de la marca como miembro de la casa.</li>
-            <li><strong>Nexo comercial directo:</strong> Relación fluida con los puntos de venta físicos y hoteleros.</li>
-            <li><strong>Solución accesible:</strong> Esquema 'precio amigo' sin costos corporativos inflados.</li>
+            <li><strong>Sensibilidad operativa:</strong> Entender tiempos reales de cocina, salón y hospitalidad.</li>
+            <li><strong>Inversión genuina:</strong> Disposición a aportar materiales propios y conocimiento técnico.</li>
+            <li><strong>Continuidad:</strong> Un compromiso que permanece y crece junto al legado de Martino Wines.</li>
           </ul>
         </div>
 
         <div class="eco-card">
-          <span class="card-badge badge-mercury">Brazo Tecnológico</span>
+          <span class="card-badge badge-mercury">Software & IA</span>
           <h3 class="card-title">Mercury Code & Design</h3>
           <p class="card-desc">
-            Equipo especializado en arquitectura digital, desarrollo web, comercio electrónico y plataformas de alta velocidad.
+            Ingeniería de software, comercio electrónico e implementación práctica de herramientas de Inteligencia Artificial.
           </p>
           <ul class="card-list">
-            <li><strong>Tiendas web activas:</strong> Plataformas en desarrollo con pasarelas de pago listas.</li>
-            <li><strong>Espacios VIP para Martino:</strong> Banners fijos, pop-ups y catálogos interactivos.</li>
-            <li><strong>Soporte continuo:</strong> Mantenimiento, seguridad y optimización móvil 24/7.</li>
+            <li><strong>IA Aplicada:</strong> Automatización de catálogos, asistencia inteligente y análisis de datos.</li>
+            <li><strong>Tiendas Web Activas:</strong> Vitrina preferencial en nodos de Guaymallén y Ciudad.</li>
+            <li><strong>Comunicaciones:</strong> Despliegue de red Discord por voz para sincronizar Salón y Cocina.</li>
           </ul>
         </div>
 
         <div class="eco-card">
-          <span class="card-badge badge-mysterik">Brazo Creativo</span>
+          <span class="card-badge badge-mysterik">Publicidad & Medios</span>
           <h3 class="card-title">Mysterik Producciones</h3>
           <p class="card-desc">
-            Productora publicitaria enfocada en estética cinematográfica, fotografía de producto y campañas de alto impacto.
+            Dirección de arte, fotografía estética y narrativa audiovisual para proyectar cada innovación de la bodega.
           </p>
           <ul class="card-list">
-            <li><strong>Producción audiovisual:</strong> Cobertura de inauguraciones, catas y eventos de lujo.</li>
-            <li><strong>Contenido para redes:</strong> Reels y TikToks de nivel internacional para las etiquetas.</li>
-            <li><strong>Branding refinado:</strong> Respeto total por la elegancia y tradición de Martino Wines.</li>
+            <li><strong>Cobertura de Hitos:</strong> Inauguración de tiendas web, catas y experiencias.</li>
+            <li><strong>Storytelling Gastronómico:</strong> Registro visual del ahumado en barrica Curo Wines.</li>
+            <li><strong>Identidad de Lujo:</strong> Contenido alineado con el patrimonio histórico de 1901.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="subtle-hint">
+        💡 <em>Sugerencia implícita:</em> Cuando las capacidades tecnológicas, creativas y operativas ya se encuentran dentro de la propia casa, capitalizarlas representa la decisión más natural y rentable.
+      </div>
+    </section>
+
+    <!-- SLIDE 3: NUEVAS VERTICALES OPERATIVAS Y GASTRONÓMICAS -->
+    <section class="slide" data-index="3">
+      <div class="slide-kicker">Ampliación de Verticales de Valor</div>
+      <h2 class="slide-title">4 Nuevas Verticales Tangibles para el Restaurante y la Bodega</h2>
+      <p class="slide-subtitle">
+        Más allá del posicionamiento web, se proponen cuatro intervenciones concretas que reducen costos de capital, 
+        crean productos que ganan valor con el paso de los meses y modernizan la operación diaria.
+      </p>
+
+      <div class="grid-4">
+        <div class="feature-card">
+          <span class="card-badge badge-craft">Infraestructura · Inversión Propia</span>
+          <h3 class="card-title">❄️ Pequeña Cámara Frigorífica</h3>
+          <p class="card-desc">
+            Construcción de una cámara frigorífica compacta aportando <strong>materiales propios ya disponibles</strong> a modo de inversión directa para Martino Wines, optimizando la cadena de frío y maduración sin exigir un gran desembolso inicial.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-wine">Patrimonio & Gastronomía</span>
+          <h3 class="card-title">🛢️ Barrica Curo Wines → Cabaña de Ahumado</h3>
+          <p class="card-desc">
+            Reutilización de una barrica de <strong>Curo Wines</strong> convertida en cabaña de ahumado para elaborar <strong>charcutería artesanal en el restaurante</strong>: una propuesta que se mantiene en el tiempo y se valoriza cada vez más.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-mercury">Sincronización Operativa</span>
+          <h3 class="card-title">🎧 Discord Martino: Cocina & Salón por Voz</h3>
+          <p class="card-desc">
+            Implementación del servidor Discord de Martino para conectar cocina y salón mediante <strong>comandos de voz y comunicación directa con micrófonos y auriculares</strong>, logrando un servicio silencioso, ágil y sin fricciones.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-gold">Vanguardia Tecnológica</span>
+          <h3 class="card-title">🤖 Inteligencia Artificial & Software</h3>
+          <p class="card-desc">
+            Aplicación de conocimientos avanzados en IA y desarrollo de software para automatizar atención multi-idioma, control de stock de charcutería/vinos, predicción de demanda y herramientas internas a medida.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: EL CICLO GASTRONÓMICO QUE SE VALORIZA CON EL TIEMPO -->
+    <section class="slide" data-index="4">
+      <div class="slide-kicker">Economía Gastronómica Circular</div>
+      <h2 class="slide-title">Cámara Frigorífica + Barrica Curo Wines: Valor que Madura con el Tiempo</h2>
+      <p class="slide-subtitle">
+        A diferencia de los insumos gastronómicos convencionales que pierden valor rápidamente, la charcutería curada y ahumada en madera de barrica sigue la misma lógica noble del gran vino: el tiempo multiplica su precio y su prestigio.
+      </p>
+
+      <div class="grid-3">
+        <div class="feature-card">
+          <span class="card-badge badge-craft">1. Aporte de Materiales</span>
+          <h3 class="card-title">Frío Controlado como Inversión</h3>
+          <p class="card-desc">Poner a disposición materiales propios para levantar la cámara frigorífica demuestra un compromiso en hechos concretos.</p>
+          <ul class="card-list">
+            <li>Respaldo físico para almacenar cortes, piezas curadas e insumos de cocina.</li>
+            <li>Ahorro inmediato en costos de equipamiento para Martino Wines.</li>
+            <li>Ambiente controlado ideal para estacionar charcutería artesanal.</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-wine">2. Identidad Curo Wines</span>
+          <h3 class="card-title">La Cabaña de Ahumado</h3>
+          <p class="card-desc">Transformar una barrica de Curo Wines en estación de ahumado une la enología con la alta charcutería.</p>
+          <ul class="card-list">
+            <li>Aroma inconfundible de roble envinado en cada pieza elaborada en el restaurante.</li>
+            <li>Atractivo visual y fotográfico único para el enoturismo.</li>
+            <li>Economía circular con sello 100% patrimonial.</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-gold">3. Activo Apreciable</span>
+          <h3 class="card-title">Más Valor con el Tiempo</h3>
+          <p class="card-desc">Una línea gastronómica propia que eleva la experiencia de maridaje y genera nuevas fuentes de ingreso.</p>
+          <ul class="card-list">
+            <li>Piezas que al curarse aumentan su valor percibido y su margen comercial.</li>
+            <li>Posibilidad de ofrecer tablas de autor en el restaurante y degustaciones en Vinoteca Princess.</li>
+            <li>Despacho sincronizado al instante gracias al canal de voz en Discord.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 3: LOS DOS NODOS CLAVE EN MENDOZA -->
-    <section class="slide" data-index="3">
-      <div class="slide-kicker">Territorio Vigente</div>
+    <!-- SLIDE 5: DISCORD VOZ COCINA-SALÓN E INTELIGENCIA ARTIFICIAL -->
+    <section class="slide" data-index="5">
+      <div class="slide-kicker">Operación Inteligente</div>
+      <h2 class="slide-title">Coordinación por Voz (Discord) & Herramientas de Inteligencia Artificial</h2>
+      <p class="slide-subtitle">
+        Soluciones nacidas de comprender dónde se producen los cuellos de botella en un servicio gastronómico de excelencia y cómo la tecnología actual los resuelve con elegancia.
+      </p>
+
+      <div class="grid-2">
+        <div class="feature-card">
+          <span class="card-badge badge-mercury">Comunicación Directa Cocina–Salón</span>
+          <h3 class="card-title">🎧 Red de Voz Discord con Auriculares y Micrófonos</h3>
+          <p class="card-desc">
+            En un restaurante de bodega donde los tiempos entre pasos y maridajes definen la experiencia del comensal, la comunicación instantánea es decisiva.
+          </p>
+          <ul class="card-list">
+            <li><strong>Comandos de Voz Directos:</strong> Avisos inmediatos de salida de platos, punto de cocción, llegada de mesas VIP o reposición de copas sin caminar hasta la cocina.</li>
+            <li><strong>Silencio y Elegancia en Salón:</strong> El comensal percibe una coreografía fluida y silenciosa mediante auriculares discretos.</li>
+            <li><strong>Costo Cero en Licencias:</strong> Aprovecha una arquitectura digital robusta configurada internamente por quien conoce el flujo del restaurante.</li>
+          </ul>
+        </div>
+
+        <div class="feature-card">
+          <span class="card-badge badge-gold">Desarrollo de Software & IA</span>
+          <h3 class="card-title">🤖 Inteligencia Artificial Aplicada a Martino</h3>
+          <p class="card-desc">
+            Integración de herramientas modernas de IA y desarrollo de software a medida para multiplicar la productividad comercial y operativa.
+          </p>
+          <ul class="card-list">
+            <li><strong>Sommelier & Asistente Digital IA:</strong> Recomendación interactiva en las tiendas web sobre varietales curiosos (Sangiovese, Marselan, Pedro Ximénez) y maridajes con charcutería ahumada.</li>
+            <li><strong>Gestión y Automatización:</strong> Control inteligente de inventario, seguimiento de cupones promocionales y reportes claros en tiempo real.</li>
+            <li><strong>Optimización de Contenidos:</strong> Traducción instantánea para turistas extranjeros (inglés/portugués) y generación ágil de material comercial.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: LOS DOS NODOS CLAVE EN MENDOZA -->
+    <section class="slide" data-index="6">
+      <div class="slide-kicker">Territorio Comercial Vigente</div>
       <h2 class="slide-title">Dos Nodos Estratégicos Activos en Mendoza</h2>
       <p class="slide-subtitle">
-        Contamos con dos bocas físicas y digitales en funcionamiento que abarcan tanto el gran volumen de consumo mendocino como el turismo internacional de alta gama.
+        La innovación interna de la bodega se conecta hacia afuera con dos bocas físicas y digitales vigentes que cubren tanto el consumo cotidiano como el turismo internacional.
       </p>
 
       <div class="grid-2">
@@ -933,13 +1091,12 @@
             </div>
           </div>
           <p class="card-desc">
-            Punto neurálgico en una de las zonas de mayor circulación comercial de Gran Mendoza. 
-            Combina retiro express físico con tienda web desarrollada por Mercury Code & Design.
+            Punto neurálgico de alta densidad comercial en el Gran Mendoza. Combina punto de retiro express con tienda web desarrollada por Mercury Code & Design.
           </p>
           <ul class="card-list">
-            <li><strong>Perfil de Consumo:</strong> Consumo familiar, reuniones sociales y compras ágiles por caja.</li>
-            <li><strong>Estrategia Martino:</strong> Posicionamiento destacado de líneas frescas como <em>Fruto</em> y <em>Martino Varietales</em>.</li>
-            <li><strong>Cobertura Mysterik:</strong> Producción de piezas visuales promocionando entregas rápidas y combos de inauguración.</li>
+            <li><strong>Perfil de Consumo:</strong> Familias, eventos sociales y compra ágil por caja.</li>
+            <li><strong>Estrategia Martino:</strong> Destaque preferencial para líneas dinámicas como <em>Fruto</em> y <em>Martino Varietales</em>.</li>
+            <li><strong>Impulso Digital:</strong> Promociones automatizadas y piezas audiovisuales creadas por Mysterik Producciones.</li>
           </ul>
         </div>
 
@@ -952,337 +1109,239 @@
             </div>
           </div>
           <p class="card-desc">
-            Esquina dorada del centro mendocino. El lobby del Hotel Princess concentra turismo extranjero 
-            y ejecutivos de negocios, mientras que Vinoteca Princess es una referencia boutique especializada.
+            Esquina estratégica del microcentro mendocino. El Hotel Princess recibe turismo internacional y corporativo, junto a la cava boutique de Vinoteca Princess.
           </p>
           <ul class="card-list">
-            <li><strong>Perfil de Consumo:</strong> Turistas receptivos de alto ticket, visitantes corporativos y amantes del vino de autor.</li>
-            <li><strong>Estrategia Martino:</strong> Vitrina de lujo para líneas premium (<em>Superiore</em>, <em>Baldomir</em>) y varietales curiosos.</li>
-            <li><strong>Acción Sensorial:</strong> 'Copa de Bienvenida Martino' para huéspedes y degustaciones guiadas en la vinoteca.</li>
+            <li><strong>Perfil de Consumo:</strong> Turistas de alto ticket y amantes del vino de autor.</li>
+            <li><strong>Estrategia Martino:</strong> Vitrina para <em>Superiore</em>, <em>Baldomir</em> y degustación de charcutería ahumada en barrica Curo Wines.</li>
+            <li><strong>Puente al Restaurante:</strong> La copa de bienvenida invita al turista a reservar su experiencia completa en la bodega.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 4: EL HITO DE INAUGURACIÓN -->
-    <section class="slide" data-index="4">
+    <!-- SLIDE 7: EL HITO DE INAUGURACIÓN WEB -->
+    <section class="slide" data-index="7">
       <div class="slide-kicker">Hito de Lanzamiento</div>
-      <h2 class="slide-title">Inauguración de Tiendas Web & Despliegue Publicitario</h2>
+      <h2 class="slide-title">Inauguración de Tiendas Web & Cobertura Multifrente</h2>
       <p class="slide-subtitle">
-        Aprovecharemos el lanzamiento oficial de las plataformas web desarrolladas por Mercury Code & Design para posicionar a Martino Wines como la bodega insignia aliada.
+        El lanzamiento oficial de las plataformas web será el escenario ideal para presentar a Martino Wines como bodega insignia, exhibiendo tanto sus vinos como su evolución gastronómica y tecnológica.
       </p>
 
       <div class="grid-3">
         <div class="feature-card">
           <span class="card-badge badge-mysterik">Mysterik Producciones</span>
-          <h3 class="card-title">Campaña Audiovisual</h3>
-          <p class="card-desc">Filmación y fotografía profesional del evento, reseñas sensoriales de las etiquetas y entrevistas breves.</p>
+          <h3 class="card-title">Producción Audiovisual</h3>
+          <p class="card-desc">Registro cinematográfico del evento inaugural, las botellas y el ritual de la cabaña de ahumado.</p>
           <ul class="card-list">
-            <li>Storytelling: Tradición centenaria de 1901 unida a la vanguardia tecnológica.</li>
-            <li>Cápsulas dinámicas para Instagram y TikTok.</li>
-            <li>Contenido de alta calidad disponible para las redes de Martino.</li>
+            <li>Storytelling que conecta la herencia de 1901 con la vanguardia actual.</li>
+            <li>Reels y cápsulas de alta estética para redes sociales.</li>
+            <li>Banco de contenidos disponible para la comunicación de Martino.</li>
           </ul>
         </div>
 
         <div class="feature-card">
-          <span class="card-badge badge-wine">Activación Presencial</span>
-          <h3 class="card-title">Brindis en Vinoteca Princess</h3>
-          <p class="card-desc">Evento inaugural con copas de Martino Wines para invitados especiales, referentes gastronómicos y hoteleros.</p>
+          <span class="card-badge badge-wine">Experiencia Sensorial</span>
+          <h3 class="card-title">Brindis & Maridaje</h3>
+          <p class="card-desc">Activación presencial en Vinoteca Princess y Lobby del Hotel Princess con referentes del sector.</p>
           <ul class="card-list">
-            <li>Degustación guiada de líneas de alta gama.</li>
-            <li>Material gráfico físico con QR para compra digital inmediata.</li>
-            <li>Copa de bienvenida que deja una huella imborrable.</li>
+            <li>Copa de bienvenida Martino Wines para huéspedes e invitados.</li>
+            <li>Degustación de charcutería ahumada como sello distintivo.</li>
+            <li>Códigos QR para compra inmediata de botellas en la web.</li>
           </ul>
         </div>
 
         <div class="feature-card">
-          <span class="card-badge badge-mercury">Mercury Code & Design</span>
-          <h3 class="card-title">Despliegue E-Commerce</h3>
-          <p class="card-desc">Visibilidad máxima en la tienda web desde el primer segundo de funcionamiento.</p>
+          <span class="card-badge badge-mercury">Mercury Code & Design + IA</span>
+          <h3 class="card-title">Tracción E-Commerce</h3>
+          <p class="card-desc">Posición privilegiada en la plataforma online desde el primer minuto de apertura.</p>
           <ul class="card-list">
-            <li>Banner principal exclusivo 'Bodega Patrocinadora'.</li>
-            <li>Cupón especial de lanzamiento para incentivar primeras compras.</li>
-            <li>Base de datos de compradores para recompras directas.</li>
+            <li>Banner principal exclusivo 'Bodega Insignia'.</li>
+            <li>Asistente de recomendación con IA para compradores online.</li>
+            <li>Captación de clientes para recompra y visitas a bodega.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 5: LOS 4 FRENTES ESTRATÉGICOS -->
-    <section class="slide" data-index="5">
-      <div class="slide-kicker">Propuesta de Valor Integral</div>
-      <h2 class="slide-title">Los 4 Frentes Estratégicos de Interés para Martino</h2>
+    <!-- SLIDE 8: LOS 4 FRENTES ESTRATÉGICOS -->
+    <section class="slide" data-index="8">
+      <div class="slide-kicker">Visión Integral de Negocio</div>
+      <h2 class="slide-title">Los 4 Frentes Estratégicos de Interés para Martino Wines</h2>
       <p class="slide-subtitle">
-        Una alianza integral pensada para responder a las prioridades directivas de la bodega: imagen, legado, ventas directas y expansión de canales.
+        Cada iniciativa técnica, gastronómica y comercial converge en cuatro beneficios estructurales para la bodega.
       </p>
 
       <div class="grid-4">
         <div class="pillar-box">
           <div class="pillar-num">01</div>
-          <h3 class="pillar-title">Imagen como Actor Local</h3>
-          <p class="card-desc">Consolidar a Martino Wines en el circuito urbano y turístico de Mendoza, vinculándola con dinamismo, calidad y vanguardia.</p>
+          <h3 class="pillar-title">Imagen como Actor Local de Vanguardia</h3>
+          <p class="card-desc">Consolidar la presencia de Martino en el corazón turístico y comercial de Mendoza, sumando hitos de identidad como la charcutería ahumada en barrica Curo Wines.</p>
         </div>
 
         <div class="pillar-box">
           <div class="pillar-num">02</div>
-          <h3 class="pillar-title">Trayectoria & Respaldo a Máximo</h3>
-          <p class="card-desc">Apoyar a su propio colaborador proyecta liderazgo humano y Responsabilidad Social Empresaria, sumando prestigio al legado de la bodega.</p>
+          <h3 class="pillar-title">Trayectoria, Legado y Talento Propio</h3>
+          <p class="card-desc">Cuando una bodega impulsa proyectos e inversiones que nacen del recorrido de su propia gente, fortalece su cultura interna y construye un legado de liderazgo auténtico.</p>
         </div>
 
         <div class="pillar-box">
           <div class="pillar-num">03</div>
-          <h3 class="pillar-title">Flujo de Clientes & Ventas</h3>
-          <p class="card-desc">Atracción de compras mediante promociones web dirigidas y la copa de cortesía que transforma huéspedes en compradores directos.</p>
+          <h3 class="pillar-title">Flujo de Clientes & Excelencia en Servicio</h3>
+          <p class="card-desc">Tracción de ventas mediante promociones web y copa de bienvenida, respaldada en el restaurante por una atención impecable coordinada por voz vía Discord.</p>
         </div>
 
         <div class="pillar-box">
           <div class="pillar-num">04</div>
-          <h3 class="pillar-title">Aterrizaje en HORECA & B2B</h3>
-          <p class="card-desc">Puente comercial para colocar los vinos de Martino en restaurantes, hoteles y distribuidoras aliadas a través de nuestra solución técnica.</p>
+          <h3 class="pillar-title">Aterrizaje en HORECA & Distribución</h3>
+          <p class="card-desc">Puente B2B para posicionar los vinos de Martino en restaurantes, hoteles y distribuidoras aliadas mediante una solución digital ágil y accesible.</p>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 6: DETALLE FRENTES 1 Y 2 -->
-    <section class="slide" data-index="6">
-      <div class="slide-kicker">Pilares Institucionales</div>
-      <h2 class="slide-title">Frente 1 & 2: Presencia Territorial y el Valor de Máximo</h2>
-      <p class="slide-subtitle">
-        Cómo esta colaboración refuerza el posicionamiento de la bodega en Mendoza y potencia la cultura de empoderamiento interno.
-      </p>
-
-      <div class="grid-2">
-        <div class="feature-card">
-          <span class="card-badge badge-wine">Frente 1: Territorio & Prestigio</span>
-          <h3 class="card-title">La Bodega en el Corazón Urbano</h3>
-          <p class="card-desc">
-            Aunque la bodega histórica reside en Mayor Drummond y sus viñedos en Agrelo, el 70% de las decisiones de compra turística se concentran en la Ciudad de Mendoza.
-          </p>
-          <ul class="card-list">
-            <li><strong>Vitrina Turística Permanente:</strong> Los viajeros que llegan al Hotel Princess conocen Martino desde su llegada.</li>
-            <li><strong>Difusión de Varietales Curiosos:</strong> Fichas interactivas explicadas de forma didáctica por Mercury Code & Design.</li>
-            <li><strong>Banners Estratégicos:</strong> Presencia permanente en la tienda web sin costos adicionales de pauta.</li>
-          </ul>
-        </div>
-
-        <div class="feature-card">
-          <span class="card-badge badge-gold">Frente 2: Talento & Legado</span>
-          <h3 class="card-title">Invertir en Nuestro Propio Equipo</h3>
-          <p class="card-desc">
-            Las empresas más admiradas no buscan todo afuera; potencian a sus colaboradores para construir capacidades diferenciales desde adentro.
-          </p>
-          <ul class="card-list">
-            <li><strong>Compromiso Genuino:</strong> Conozco la bodega, su historia y sus estándares de calidad como nadie de afuera podría hacerlo.</li>
-            <li><strong>Caso de Éxito de Innovación:</strong> Martino Wines demuestra modernidad y liderazgo al auspiciar una solución tecnológica y publicitaria nacida en su seno.</li>
-            <li><strong>Departamento Digital Exclusivo:</strong> Martino obtiene un equipo de desarrollo y medios comprometido a un costo accesible.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- SLIDE 7: DETALLE FRENTES 3 Y 4 -->
-    <section class="slide" data-index="7">
-      <div class="slide-kicker">Pilares Comerciales</div>
-      <h2 class="slide-title">Frente 3 & 4: Monetización Directa y Conexión HORECA</h2>
-      <p class="slide-subtitle">
-        Mecanismos de conversión comercial inmediata y apertura de nuevos canales gastronómicos y de distribución.
-      </p>
-
-      <div class="grid-2">
-        <div class="feature-card">
-          <span class="card-badge badge-wine">Frente 3: Flujos de Venta</span>
-          <h3 class="card-title">De la Degustación a la Botella</h3>
-          <p class="card-desc">
-            Unimos la experiencia presencial en el hotel y la vinoteca con la compra digital inmediata.
-          </p>
-          <ul class="card-list">
-            <li><strong>Activación 'Copa de Vino':</strong> Genera el primer contacto sensorial y deriva a compras directas de botellas.</li>
-            <li><strong>Cupones Exclusivos:</strong> Beneficios para huéspedes y clientes habituales de Paisana Bebidas.</li>
-            <li><strong>Logística Veloz:</strong> Retiro inmediato en punto físico o entrega rápida en Gran Mendoza.</li>
-          </ul>
-        </div>
-
-        <div class="feature-card">
-          <span class="card-badge badge-gold">Frente 4: HORECA & B2B</span>
-          <h3 class="card-title">Aterrizaje en Nuevas Cartas</h3>
-          <p class="card-desc">
-            Nuestros vínculos comerciales con el sector hotelero y de distribución abren puertas directas a la gastronomía mendocina.
-          </p>
-          <ul class="card-list">
-            <li><strong>Puente con Restaurantes:</strong> Contacto directo para incorporar etiquetas en cartas gastronómicas.</li>
-            <li><strong>Distribución Asociada:</strong> Vínculo con redes comerciales de Paisana Bebidas.</li>
-            <li><strong>Módulo B2B Accesible:</strong> Plataforma web de pedidos simplificados para negocios gastronómicos.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- SLIDE 8: ACCIONES CONCRETAS GANA-GANA -->
-    <section class="slide" data-index="8">
-      <div class="slide-kicker">Activaciones Inmediatas</div>
-      <h2 class="slide-title">Mecánicas Concretas 'Gana-Gana' Listas para Ejecutar</h2>
-      <p class="slide-subtitle">
-        Acciones tangibles que comenzarán a funcionar desde el primer día, diseñadas para generar resultados comerciales y alto prestigio.
-      </p>
-
-      <div class="grid-4">
-        <div class="feature-card">
-          <span class="card-badge badge-gold">Sensorial</span>
-          <h3 class="card-title">Copa de Bienvenida</h3>
-          <p class="card-desc">Voucher de cortesía para huéspedes en Hotel Princess para degustar Martino en Vinoteca Princess.</p>
-        </div>
-
-        <div class="feature-card">
-          <span class="card-badge badge-mercury">Digital</span>
-          <h3 class="card-title">Vitrina Principal Web</h3>
-          <p class="card-desc">Posición #1 y banner exclusivo en las tiendas web de Mercury Code & Design para Martino Wines.</p>
-        </div>
-
-        <div class="feature-card">
-          <span class="card-badge badge-wine">Eventos</span>
-          <h3 class="card-title">Catas Guiadas</h3>
-          <p class="card-desc">Degustaciones técnicas mensuales en la cava de Vinoteca Princess para público selecto y turistas VIP.</p>
-        </div>
-
-        <div class="feature-card">
-          <span class="card-badge badge-mysterik">Audiovisual</span>
-          <h3 class="card-title">Cobertura Mysterik</h3>
-          <p class="card-desc">Producción continua de fotos y videos de cada activación, aportando material de lujo a Martino.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SLIDE 9: SERVICIOS INTEGRALES DEL ECOSISTEMA -->
+    <!-- SLIDE 9: MAPA COMPLETO DEL ECOSISTEMA -->
     <section class="slide" data-index="9">
-      <div class="slide-kicker">Capacidades del Ecosistema</div>
-      <h2 class="slide-title">Servicios Integrados de Mercury Code & Design y Mysterik</h2>
+      <div class="slide-kicker">Capacidad Multidisciplinaria</div>
+      <h2 class="slide-title">Un Ecosistema Completo Puesto a Disposición de la Casa</h2>
       <p class="slide-subtitle">
-        Una solución profesional completa que cubre desde la infraestructura digital de software hasta la producción de medios publicitarios.
+        La convergencia de desarrollo de software, inteligencia artificial, producción audiovisual, infraestructura de frío y gastronomía artesanal en un solo vínculo de confianza.
       </p>
 
-      <div class="grid-4">
+      <div class="grid-3">
         <div class="feature-card">
-          <span class="card-badge badge-mercury">Mercury</span>
-          <h3 class="card-title">Desarrollo Web & Tiendas</h3>
-          <p class="card-desc">Plataformas e-commerce veloces, pasarelas de cobro seguras y adaptabilidad total para teléfonos móviles.</p>
+          <span class="card-badge badge-mercury">Tecnología & IA</span>
+          <h3 class="card-title">Software & Operación</h3>
+          <ul class="card-list">
+            <li>Desarrollo y soporte de tiendas web con Mercury Code & Design.</li>
+            <li>Herramientas de Inteligencia Artificial para ventas y gestión.</li>
+            <li>Red Discord por voz con micrófonos y auriculares para Cocina y Salón.</li>
+            <li>Banners y espacios destacados fijos en plataformas digitales.</li>
+          </ul>
         </div>
 
         <div class="feature-card">
-          <span class="card-badge badge-mysterik">Mysterik</span>
-          <h3 class="card-title">Publicidad & Audiovisual</h3>
-          <p class="card-desc">Fotografía de botella de alta estética, filmación de reels cinematográficos y cobertura de eventos y catas.</p>
+          <span class="card-badge badge-craft">Restaurante & Frío</span>
+          <h3 class="card-title">Infraestructura & Producto</h3>
+          <ul class="card-list">
+            <li>Materiales propios aportados como inversión para pequeña cámara frigorífica.</li>
+            <li>Transformación de barrica Curo Wines en cabaña de ahumado.</li>
+            <li>Elaboración de charcutería artesanal que se valoriza con el tiempo.</li>
+            <li>Optimización de márgenes y diferenciación gastronómica.</li>
+          </ul>
         </div>
 
         <div class="feature-card">
-          <span class="card-badge badge-mercury">Mercury</span>
-          <h3 class="card-title">Gestión de Espacios Web</h3>
-          <p class="card-desc">Banners promocionales preferenciales, pop-ups de bienvenida y páginas de aterrizaje (landing pages) exclusivas.</p>
+          <span class="card-badge badge-mysterik">Publicidad & Ventas</span>
+          <h3 class="card-title">Medios & Expansión</h3>
+          <ul class="card-list">
+            <li>Fotografía y cine publicitario con Mysterik Producciones.</li>
+            <li>Cobertura de inauguraciones, degustaciones y ciclo de ahumados.</li>
+            <li>Activación de Copa de Bienvenida en Lobby del Hotel Princess.</li>
+            <li>Gestión comercial activa para aterrizar en nuevos restaurantes.</li>
+          </ul>
         </div>
-
-        <div class="feature-card">
-          <span class="card-badge badge-wine">Máximo Gómez Saa</span>
-          <h3 class="card-title">Vinculaciones & Ventas</h3>
-          <p class="card-desc">Coordinación directa de stock en los puntos físicos, acuerdos con restaurantes y seguimiento de compras.</p>
-        </div>
+      </div>
+      <div class="subtle-hint">
+        ✨ <em>Una reflexión natural:</em> Reunir estas tres verticales contratando proveedores por separado implicaría costos altísimos y meses de curva de aprendizaje; aquí nacen listas para ejecutarse porque parten de alguien que ya camina Martino Wines.
       </div>
     </section>
 
     <!-- SLIDE 10: ESQUEMAS FINANCIEROS Y PRECIO AMIGO -->
     <section class="slide" data-index="10">
-      <div class="slide-kicker">Propuesta de Financiamiento</div>
-      <h2 class="slide-title">Estructura Flexible: Subcontratación a 'Precio Amigo'</h2>
+      <div class="slide-kicker">Financiamiento Profesional & Accesible</div>
+      <h2 class="slide-title">Modalidades de Colaboración, Inversión y 'Precio Amigo'</h2>
       <p class="slide-subtitle">
-        Modelos diseñados con total honestidad y transparencia para adecuarse a la comodidad financiera de Martino Wines.
+        Opciones estructuradas con flexibilidad y respeto, donde incluso se aportan materiales físicos propios para facilitar el arranque y generar un verdadero Gana-Gana.
       </p>
 
       <div class="grid-3">
         <div class="tier-card featured">
           <div class="tier-ribbon">Recomendada</div>
-          <h3 class="tier-name">Alianza Híbrida</h3>
-          <p class="tier-concept">Inversión tecnológica accesible + canje de producto para activaciones.</p>
+          <h3 class="tier-name">Alianza de Inversión Mixta</h3>
+          <p class="tier-concept">Aporte de materiales propios + financiamiento tecnológico accesible + producto.</p>
           <div class="tier-price-box">
-            <div class="tier-price-title">Costo Accesible + Vino</div>
-            <div class="tier-price-sub">Mínimo impacto de caja para la bodega</div>
+            <div class="tier-price-title">Inversión Compartida</div>
+            <div class="tier-price-sub">Mínimo impacto de caja y activos duraderos</div>
           </div>
           <ul class="card-list">
-            <li>Aporte inicial reducido para servidores y mantenimiento web.</li>
-            <li>Cajas de vino asignadas a las degustaciones en Vinoteca Princess.</li>
-            <li>Comisión mínima por botella vendida a través del e-commerce.</li>
+            <li>Aporte de materiales propios para la cámara frigorífica y montaje del ahumador Curo Wines.</li>
+            <li>Aporte económico accesible para infraestructura web, IA y producción audiovisual.</li>
+            <li>Cajas de vino asignadas a las activaciones y copas en Hotel Princess.</li>
           </ul>
         </div>
 
         <div class="tier-card">
-          <h3 class="tier-name">Fee Mensual Amigo</h3>
-          <p class="tier-concept">Subcontratación fija como servicio mensual integral.</p>
+          <h3 class="tier-name">Subcontratación 'Precio Amigo'</h3>
+          <p class="tier-concept">Fee mensual accesible por el ecosistema integral de servicios.</p>
           <div class="tier-price-box">
-            <div class="tier-price-title">Fee Fijo Acordado</div>
-            <div class="tier-price-sub">Tarifa de colaborador muy por debajo de agencias</div>
+            <div class="tier-price-title">Fee Mensual Acordado</div>
+            <div class="tier-price-sub">Muy inferior a tarifas de agencias externas</div>
           </div>
           <ul class="card-list">
-            <li>Desarrollo web continuo y soporte con Mercury Code & Design.</li>
-            <li>Banners y espacios destacados fijos garantizados.</li>
-            <li>Cobertura mensual de contenidos y eventos con Mysterik Producciones.</li>
+            <li>Desarrollo web continuo, IA y soporte Discord (Mercury Code & Design).</li>
+            <li>Producción audiovisual y cobertura mensual (Mysterik Producciones).</li>
+            <li>Puesta en marcha de las mejoras gastronómicas y nexo comercial.</li>
           </ul>
         </div>
 
         <div class="tier-card">
           <h3 class="tier-name">Financiamiento por Hitos</h3>
-          <p class="tier-concept">Pagos escalonados según metas y resultados verificables.</p>
+          <p class="tier-concept">Etapas escalonadas sujetas a metas concretas y verificables.</p>
           <div class="tier-price-box">
-            <div class="tier-price-title">3 Tramos Escalonados</div>
-            <div class="tier-price-sub">Cero riesgo para Martino Wines</div>
+            <div class="tier-price-title">3 Tramos por Resultados</div>
+            <div class="tier-price-sub">Avance paso a paso sin riesgo</div>
           </div>
           <ul class="card-list">
-            <li><strong>Hito 1:</strong> Inauguración web con cobertura completa de Mysterik.</li>
-            <li><strong>Hito 2:</strong> Activación de la copa de cortesía en Hotel Princess.</li>
-            <li><strong>Hito 3:</strong> Primeras vinculaciones B2B con restaurantes/distribuidores.</li>
+            <li><strong>Hito 1:</strong> Inauguración web + Discord Cocina–Salón operativo.</li>
+            <li><strong>Hito 2:</strong> Cámara frigorífica operativa + cabaña de ahumado Curo Wines.</li>
+            <li><strong>Hito 3:</strong> Activación en Hotel Princess y primeras cuentas HORECA.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- SLIDE 11: COMPARATIVA CON AGENCIA EXTERNA -->
+    <!-- SLIDE 11: COMPARATIVA CON PROVEEDORES EXTERNOS -->
     <section class="slide" data-index="11">
-      <div class="slide-kicker">Análisis Costo-Beneficio</div>
-      <h2 class="slide-title">¿Por Qué Aliarse con Máximo Supera a Cualquier Agencia?</h2>
+      <div class="slide-kicker">Perspectiva Costo-Beneficio</div>
+      <h2 class="slide-title">Proveedores Externos vs. Construir sobre el Talento de la Casa</h2>
       <p class="slide-subtitle">
-        Una comparativa transparente entre contratar agencias externas y trabajar con un recurso interno de confianza.
+        Una comparación objetiva que permite dimensionar el valor silencioso de contar con compromiso e iniciativa dentro del propio equipo.
       </p>
 
       <div class="table-container">
         <table>
           <thead>
             <tr>
-              <th style="width: 24%;">Aspecto Evaluado</th>
-              <th style="width: 38%;">Agencias Tradicionales Externas</th>
-              <th class="col-destacada" style="width: 38%;">Máximo Gómez Saa (Mercury + Mysterik)</th>
+              <th style="width: 22%;">Dimensión</th>
+              <th style="width: 39%;">Agencias / Proveedores Externos</th>
+              <th class="col-destacada" style="width: 39%;">Iniciativa Interna Integral (Mercury + Mysterik)</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>Costo Financiero</strong></td>
-              <td>Tarifas en dólares, fees rígidos y cobro por cada cambio de código o video.</td>
-              <td class="cell-highlight"><strong>'Precio amigo' altamente accesible</strong>, con posibilidad de canje en producto/vino.</td>
+              <td><strong>Comprensión de la Bodega</strong></td>
+              <td>Desconocen el pulso diario del salón, la cocina y la identidad de los vinos.</td>
+              <td class="cell-highlight"><strong>Nace desde adentro:</strong> soluciones pensadas a partir de la experiencia diaria en Martino.</td>
             </tr>
             <tr>
-              <td><strong>Tiendas Web & Tráfico</strong></td>
-              <td>Solo desarrollan el sitio. No poseen tiendas propias ni garantizan compradores locales.</td>
-              <td class="cell-highlight"><strong>Tiendas web activas y propias</strong> con vitrina preferencial para Martino Wines.</td>
+              <td><strong>Infraestructura & Gastronomía</strong></td>
+              <td>Cotizan equipamiento a precio de mercado; no proponen valor gastronómico.</td>
+              <td class="cell-highlight"><strong>Inversión de materiales propios</strong> para cámara frigorífica + barrica Curo Wines como ahumador.</td>
             </tr>
             <tr>
-              <td><strong>Puntos Físicos en Mendoza</strong></td>
-              <td>Cero presencia en el terreno. Desconectados del circuito local mendocino.</td>
-              <td class="cell-highlight"><strong>Dos bocas reales:</strong> Guaymallén (Paisana) y Ciudad (Hotel Princess / Vinoteca Princess).</td>
+              <td><strong>Coordinación Operativa</strong></td>
+              <td>Sistemas de intercomunicación cerrados de alto costo en dólares.</td>
+              <td class="cell-highlight"><strong>Discord Martino por voz</strong> con auriculares y micrófonos para sincronizar Cocina y Salón.</td>
             </tr>
             <tr>
-              <td><strong>Compromiso & Pertenencia</strong></td>
-              <td>Trato impersonal; Martino es una cuenta más entre docenas de clientes.</td>
-              <td class="cell-highlight"><strong>Compromiso de equipo:</strong> pasión, lealtad y orgullo por el legado de Martino Wines.</td>
+              <td><strong>Software, IA & Tiendas Web</strong></td>
+              <td>Cobran por cada línea de código; no poseen tiendas ni puntos físicos propios.</td>
+              <td class="cell-highlight"><strong>IA aplicada a medida</strong> y presencia VIP en tiendas activas (Guaymallén y Hotel Princess).</td>
             </tr>
             <tr>
-              <td><strong>Ventas B2B e Inserción</strong></td>
-              <td>No gestionan nexos con restaurantes, hoteles ni distribuidores.</td>
-              <td class="cell-highlight"><strong>Gestión comercial activa</strong> para colocar los vinos en nuevas cartas y redes.</td>
+              <td><strong>Valor en el Tiempo</strong></td>
+              <td>Relación transaccional que se agota al terminar el contrato puntual.</td>
+              <td class="cell-highlight"><strong>Activos que se mantienen y se valorizan</strong> (charcutería, infraestructura y trayectoria compartida).</td>
             </tr>
           </tbody>
         </table>
@@ -1291,26 +1350,26 @@
 
     <!-- SLIDE 12: HOJA DE RUTA Y CIERRE -->
     <section class="slide slide-hero" data-index="12">
-      <div class="hero-pretitle">El Próximo Paso</div>
-      <h2 class="hero-title" style="font-size: 2.35rem;">Hoja de Ruta: Hacia el Lanzamiento Oficial</h2>
-      <p class="hero-desc" style="max-width: 820px; margin-bottom: 1.4rem;">
-        Un plan de acción claro y estructurado en 4 semanas para comenzar a trabajar de inmediato.
+      <div class="hero-pretitle">Hoja de Ruta & Reflexión Final</div>
+      <h2 class="hero-title" style="font-size: 2.3rem;">Construyendo Valor que Permanece y se Valoriza</h2>
+      <p class="hero-desc" style="max-width: 840px; margin-bottom: 1.3rem;">
+        Un cronograma ordenado para activar cada vertical con naturalidad, respeto y resultados medibles desde la primera semana.
       </p>
 
-      <div style="text-align: left; max-width: 800px; margin: 0 auto 1.8rem; background: rgba(255, 255, 255, 0.05); padding: 1.4rem 2rem; border-radius: var(--radius); border: 1px solid rgba(197, 160, 89, 0.3);">
-        <p style="color: var(--gold-light); margin-bottom: 0.5rem;"><strong>Semana 1:</strong> Acuerdo de modalidad de colaboración y selección de etiquetas protagonistas con la dirección.</p>
-        <p style="color: #E2D7C8; margin-bottom: 0.5rem;"><strong>Semana 2:</strong> Mercury Code & Design carga catálogos, banners y cupones de lanzamiento en las webs.</p>
-        <p style="color: #E2D7C8; margin-bottom: 0.5rem;"><strong>Semana 3:</strong> Mysterik Producciones produce el contenido audiovisual y se activa la copa de bienvenida en Hotel Princess.</p>
-        <p style="color: var(--gold-light);"><strong>Semana 4:</strong> Inauguración oficial de las tiendas web con brindis en Vinoteca Princess y campaña en redes.</p>
+      <div style="text-align: left; max-width: 840px; margin: 0 auto 1.6rem; background: rgba(255, 255, 255, 0.05); padding: 1.3rem 1.8rem; border-radius: var(--radius); border: 1px solid rgba(197, 160, 89, 0.3); font-size: 0.9rem;">
+        <p style="color: var(--gold-light); margin-bottom: 0.45rem;"><strong>Fase 1 (Operación & Acuerdo):</strong> Puesta en marcha del Discord por voz entre Cocina y Salón con auriculares, y definición del esquema de financiamiento.</p>
+        <p style="color: #E2D7C8; margin-bottom: 0.45rem;"><strong>Fase 2 (Frío & Ahumador Curo Wines):</strong> Construcción de la pequeña cámara frigorífica con materiales propios y adecuación de la barrica Curo Wines para charcutería ahumada.</p>
+        <p style="color: #E2D7C8; margin-bottom: 0.45rem;"><strong>Fase 3 (Software, IA & Webs):</strong> Despliegue de banners, herramientas de IA y catálogos con Mercury Code & Design en los nodos de Paisana Bebidas y Vinoteca Princess.</p>
+        <p style="color: var(--gold-light);"><strong>Fase 4 (Inauguración & Medios):</strong> Cobertura audiovisual con Mysterik Producciones, copa de bienvenida en Hotel Princess y degustación de los primeros ahumados.</p>
       </div>
 
-      <div style="font-family: 'Playfair Display', serif; font-style: italic; color: var(--gold-light); font-size: 1.15rem; margin-bottom: 1.4rem;">
-        «Mi meta es que Martino Wines brille en cada canal digital y físico, aportando todo mi conocimiento y el de mis equipos para construir un legado conjunto.»
+      <div style="font-family: 'Playfair Display', serif; font-style: italic; color: var(--gold-light); font-size: 1.1rem; max-width: 820px; margin: 0 auto 1.3rem;">
+        «A veces, las soluciones más valiosas no hay que salir a buscarlas afuera: germinan naturalmente en quienes ya recorren la bodega cada día y eligen poner sus herramientas, sus materiales y su vocación al servicio de su crecimiento.»
       </div>
 
-      <p style="font-size: 0.95rem; color: #FFFFFF;">
-        <strong>Máximo Gómez Saa · Mercury Code & Design · Mysterik Producciones</strong><br>
-        <span style="color: var(--gold-light); font-size: 0.85rem;">Quedo a su entera disposición para iniciar cuando ustedes lo dispongan. ¡Muchas gracias!</span>
+      <p style="font-size: 0.92rem; color: #FFFFFF;">
+        <strong>Máximo Gómez Saá · Mercury Code & Design · Mysterik Producciones</strong><br>
+        <span style="color: var(--gold-light); font-size: 0.84rem;">A entera disposición para dar el primer paso en la modalidad que resulte más conveniente para Martino Wines.</span>
       </p>
     </section>
 
